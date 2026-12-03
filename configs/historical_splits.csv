@@ -1,0 +1,686 @@
+tracer,split,label,case_id
+PSMA,train,normal,psma_0429b5db53a944ea_2015-10-19
+PSMA,train,normal,psma_0cd58730e7446445_2016-06-11
+PSMA,train,normal,psma_1bbf6768fbbf5228_2017-05-27
+PSMA,train,normal,psma_2a630b4c5627e34d_2019-10-19
+PSMA,train,normal,psma_3c928684b9d209d2_2017-02-18
+PSMA,train,normal,psma_41260c3678449a2f_2015-07-18
+PSMA,train,normal,psma_41260c3678449a2f_2015-12-18
+PSMA,train,normal,psma_41260c3678449a2f_2016-05-13
+PSMA,train,normal,psma_43327d1d34bc5300_2020-02-14
+PSMA,train,normal,psma_485138f63be9a0a4_2015-07-04
+PSMA,train,normal,psma_4da96443cf212c5f_2022-01-15
+PSMA,train,normal,psma_4da96443cf212c5f_2022-05-14
+PSMA,train,normal,psma_52ccf5db1b96158d_2020-10-30
+PSMA,train,normal,psma_57cf81e8bb97b452_2020-08-28
+PSMA,train,normal,psma_58d3055bba19d76b_2021-01-15
+PSMA,train,normal,psma_69ea0c011af2e2d4_2014-05-01
+PSMA,train,normal,psma_69ea0c011af2e2d4_2016-07-29
+PSMA,train,normal,psma_6aaac4dc1cccd43c_2020-05-11
+PSMA,train,normal,psma_771c8dc6051db4d7_2015-12-27
+PSMA,train,normal,psma_798b3279d6980a3b_2019-05-31
+PSMA,train,normal,psma_798b3279d6980a3b_2019-08-02
+PSMA,train,normal,psma_798b3279d6980a3b_2019-11-01
+PSMA,train,normal,psma_7ee9adc7b31f780e_2016-03-18
+PSMA,train,normal,psma_838c9340e85ca431_2016-03-26
+PSMA,train,normal,psma_838c9340e85ca431_2020-02-22
+PSMA,train,normal,psma_838c9340e85ca431_2020-05-23
+PSMA,train,normal,psma_9724be80190a0274_2018-03-10
+PSMA,train,normal,psma_9b733a4106c0fe37_2019-11-22
+PSMA,train,normal,psma_9ef8f0685c79f857_2018-07-28
+PSMA,train,normal,psma_a3d54951d96f5563_2016-10-24
+PSMA,train,normal,psma_b3930f515d30fd6e_2018-10-13
+PSMA,train,normal,psma_b3930f515d30fd6e_2019-05-20
+PSMA,train,normal,psma_c1aac5281cd6dedd_2018-03-23
+PSMA,train,normal,psma_c80781b803041d12_2018-07-14
+PSMA,train,normal,psma_c80781b803041d12_2020-03-27
+PSMA,train,normal,psma_d38ec7d5180e7941_2014-12-20
+PSMA,train,normal,psma_d5b636ea4da7638b_2020-05-18
+PSMA,train,normal,psma_d7c4cf294221ea45_2018-09-07
+PSMA,train,normal,psma_ee01cba36afe0f56_2022-01-22
+PSMA,train,normal,psma_ee01cba36afe0f56_2022-05-21
+PSMA,train,normal,psma_f77011649a56cf08_2021-02-27
+PSMA,train,normal,psma_f77011649a56cf08_2021-06-26
+PSMA,test,normal,psma_0429b5db53a944ea_2016-10-29
+PSMA,test,normal,psma_08e4ed1f00357374_2015-01-03
+PSMA,test,normal,psma_206e0f3bf8cb8ed3_2015-12-25
+PSMA,test,normal,psma_2740fa8c813cd29c_2017-09-01
+PSMA,test,normal,psma_28f9ecc106933531_2017-10-28
+PSMA,test,normal,psma_28f9ecc106933531_2019-06-15
+PSMA,test,normal,psma_41260c3678449a2f_2018-10-12
+PSMA,test,normal,psma_43327d1d34bc5300_2018-10-27
+PSMA,test,normal,psma_46bee58f9758552a_2020-02-01
+PSMA,test,normal,psma_838c9340e85ca431_2019-08-31
+PSMA,test,normal,psma_8b4fac8d72277be9_2019-09-02
+PSMA,test,normal,psma_9e37770ded7defaa_2015-11-06
+PSMA,test,normal,psma_ada3f9f15facc495_2019-01-18
+PSMA,test,normal,psma_b3930f515d30fd6e_2018-03-31
+PSMA,test,normal,psma_bc6df739c0290965_2020-11-28
+PSMA,test,normal,psma_d5b636ea4da7638b_2019-09-27
+PSMA,test,normal,psma_f751ed4845fddae7_2016-04-30
+PSMA,test,normal,psma_f77011649a56cf08_2020-11-16
+PSMA,test,abnormal,psma_0198cdca94fbb95f_2019-12-28
+PSMA,test,abnormal,psma_18eba3b35ee1ddac_2020-09-05
+PSMA,test,abnormal,psma_1ca3af29b7df127d_2020-06-27
+PSMA,test,abnormal,psma_2d635a895be772d5_2019-08-10
+PSMA,test,abnormal,psma_2e53e6536753bac6_2017-08-12
+PSMA,test,abnormal,psma_7731a871ce8b4642_2014-11-27
+PSMA,test,abnormal,psma_7fa68d5b0861c0b4_2014-10-30
+PSMA,test,abnormal,psma_a56129204a801f02_2020-03-21
+PSMA,test,abnormal,psma_b5e009b02fb0a848_2020-11-16
+PSMA,test,abnormal,psma_ba5034e13e4c31f5_2019-07-05
+PSMA,test,abnormal,psma_bc70d4dbddba497e_2021-01-30
+PSMA,test,abnormal,psma_c408e60627628585_2021-11-19
+PSMA,test,abnormal,psma_c76a99febb4bf130_2018-03-19
+PSMA,test,abnormal,psma_e0cfd612e10c3ff7_2017-09-28
+PSMA,test,abnormal,psma_e3c4639102fe5c51_2020-09-25
+PSMA,test,abnormal,psma_ec45934c2fa23c76_2019-08-05
+PSMA,test,abnormal,psma_ecbe2f11374632fa_2020-09-26
+PSMA,test,abnormal,psma_f46740fcc3f44f10_2020-01-11
+FDG,train,normal,fdg_0143bab87a_07-17-2005-NA-PET-CT Ganzkoerper  primaer mit KM-33529
+FDG,train,normal,fdg_0225325b91_08-22-2005-NA-PET-CT Teilkoerper  primaer mit KM-72660
+FDG,train,normal,fdg_0410759456_08-22-2003-NA-PET-CT Ganzkoerper  primaer mit KM-20805
+FDG,train,normal,fdg_048981112f_07-31-2005-NA-Unspecified CT ABDOMEN-50330
+FDG,train,normal,fdg_05808cf24e_03-18-2006-NA-PET-CT Ganzkoerper  primaer mit KM-91344
+FDG,train,normal,fdg_05bed31780_11-24-2003-NA-PET-CT Ganzkoerper  primaer mit KM-09401
+FDG,train,normal,fdg_05d5a79faf_02-25-2005-NA-PET-CT Ganzkoerper  primaer mit KM-20586
+FDG,train,normal,fdg_05d8640f52_02-24-2005-NA-PET-CT Ganzkoerper nativ-80214
+FDG,train,normal,fdg_06d55e8295_04-17-2003-NA-PET-CT Teilkoerper  primaer mit KM-01782
+FDG,train,normal,fdg_072833774e_07-23-2006-NA-PET-CT Teilkoerper  primaer mit KM-84430
+FDG,train,normal,fdg_07b7e9abfc_02-10-2003-NA-PET-CT Ganzkoerper nativ-08717
+FDG,train,normal,fdg_08198c4f0c_11-10-2005-NA-PET-CT Ganzkoerper  primaer mit KM-57428
+FDG,train,normal,fdg_0dbf2c2731_10-27-2005-NA-PET-CT Ganzkoerper  primaer mit KM-07954
+FDG,train,normal,fdg_0e9a98ecda_02-20-2003-NA-PET-CT Ganzkoerper  primaer mit KM-36915
+FDG,train,normal,fdg_0fa313309d_10-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-74496
+FDG,train,normal,fdg_141fffa2a9_03-01-2003-NA-PET-CT Ganzkoerper nativ-74292
+FDG,train,normal,fdg_14929994cf_04-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-47251
+FDG,train,normal,fdg_176bdc5388_06-22-2006-NA-PET-CT Ganzkoerper  primaer mit KM-71560
+FDG,train,normal,fdg_1774857f8e_11-23-2006-NA-PET-CT Ganzkoerper  primaer mit KM-33663
+FDG,train,normal,fdg_1781ba966c_08-08-2002-NA-PET-CT Ganzkoerper  primaer mit KM-99061
+FDG,train,normal,fdg_17b46d7275_11-13-2003-NA-PET-CT Teilkoerper  primaer mit KM-01963
+FDG,train,normal,fdg_182bdeba22_05-10-2007-NA-PET-CT Ganzkoerper  primaer mit KM-88669
+FDG,train,normal,fdg_185bac7954_01-22-2005-NA-PET-CT Ganzkoerper  primaer mit KM-96761
+FDG,train,normal,fdg_1928952a0f_06-20-2003-NA-PET-CT Ganzkoerper  primaer mit KM-40834
+FDG,train,normal,fdg_193dea6ac7_04-10-2003-NA-PET-CT Teilkoerper nativ-95894
+FDG,train,normal,fdg_1956667fce_02-10-2006-NA-PET-CT Ganzkoerper  primaer mit KM-90464
+FDG,train,normal,fdg_1a3d4e63ee_07-03-2004-NA-PET-CT Ganzkoerper  primaer mit KM-34298
+FDG,train,normal,fdg_1a8bd52f71_05-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-99815
+FDG,train,normal,fdg_1bdefef7d5_01-14-2006-NA-PET-CT Ganzkoerper  primaer mit KM-32502
+FDG,train,normal,fdg_1cb2d26a19_06-04-2007-NA-PET-CT Ganzkoerper  primaer mit KM-70937
+FDG,train,normal,fdg_1e43e3d692_09-19-2002-NA-PET-CT Ganzkoerper  primaer mit KM-73301
+FDG,train,normal,fdg_1f2a4f4280_12-20-2002-NA-PET-CT Ganzkoerper  primaer mit KM-44694
+FDG,train,normal,fdg_1fa22c576e_10-17-2004-NA-PET-CT Ganzkoerper  primaer mit KM-16838
+FDG,train,normal,fdg_20f4a3aa02_03-17-2005-NA-PET-CT Ganzkoerper  primaer mit KM-72010
+FDG,train,normal,fdg_234f8427c0_12-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-49172
+FDG,train,normal,fdg_234f8427c0_12-09-2004-NA-PET-CT Ganzkoerper  primaer mit KM-25891
+FDG,train,normal,fdg_249c02c01c_07-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-83154
+FDG,train,normal,fdg_265c26907a_11-10-2005-NA-PET-CT Ganzkoerper  primaer mit KM-06968
+FDG,train,normal,fdg_2716c9bfff_11-20-2004-NA-PET-CT Ganzkoerper  primaer mit KM-02459
+FDG,train,normal,fdg_2745fb1adb_12-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-90513
+FDG,train,normal,fdg_274688d0a8_03-24-2007-NA-PET-CT Ganzkoerper  primaer mit KM-59557
+FDG,train,normal,fdg_277fc3c67c_11-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-80269
+FDG,train,normal,fdg_28a0a0a163_10-22-2004-NA-PET-CT Ganzkoerper  primaer mit KM-34619
+FDG,train,normal,fdg_2922971d0f_07-19-2003-NA-PET-CT Ganzkoerper  primaer mit KM-78645
+FDG,train,normal,fdg_2946d59a94_11-06-2006-NA-PET-CT Ganzkoerper nativ-66800
+FDG,train,normal,fdg_29b372cb99_11-17-2006-NA-PET-CT Ganzkoerper  primaer mit KM-23417
+FDG,train,normal,fdg_2a41141775_09-24-2005-NA-PET-CT Ganzkoerper  primaer mit KM-94391
+FDG,train,normal,fdg_2b8064fbe2_06-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-34492
+FDG,train,normal,fdg_2d9638360e_09-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-19870
+FDG,train,normal,fdg_2f2ee78c89_05-01-2003-NA-PET-CT Ganzkoerper  primaer mit KM-09129
+FDG,train,normal,fdg_2f587d00b1_09-27-2004-NA-Unspecified CT-22169
+FDG,train,normal,fdg_2f9aec0275_10-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-89491
+FDG,train,normal,fdg_302613f9a5_04-06-2007-NA-PET-CT Ganzkoerper nativ-59045
+FDG,train,normal,fdg_30287f520f_11-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-15029
+FDG,train,normal,fdg_30e2b83b74_07-21-2003-NA-PET-CT Ganzkoerper nativ-81120
+FDG,train,normal,fdg_30e2b83b74_09-01-2002-NA-PET-CT Ganzkoerper  primaer mit KM-04419
+FDG,train,normal,fdg_32219760da_03-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-33621
+FDG,train,normal,fdg_345b11778a_10-14-2005-NA-PET-CT Ganzkoerper  primaer mit KM-16793
+FDG,train,normal,fdg_3481507253_06-17-2007-NA-PET-CT Ganzkoerper  primaer mit KM-41462
+FDG,train,normal,fdg_34aa521b46_03-30-2007-NA-PET-CT Ganzkoerper  primaer mit KM-44072
+FDG,train,normal,fdg_34d3efa936_10-22-2004-NA-PET-CT Ganzkoerper  primaer mit KM-73875
+FDG,train,normal,fdg_372746cc99_07-15-2006-NA-PET-CT Ganzkoerper  primaer mit KM-08738
+FDG,train,normal,fdg_38733c001e_07-28-2006-NA-PET-CT Ganzkoerper  primaer mit KM-05310
+FDG,train,normal,fdg_389462c0ac_04-27-2003-NA-PET-CT Ganzkoerper  primaer mit KM-97036
+FDG,train,normal,fdg_389462c0ac_08-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-43274
+FDG,train,normal,fdg_389c968170_02-17-2006-NA-PET-CT Ganzkoerper  primaer mit KM-04769
+FDG,train,normal,fdg_389c968170_08-19-2005-NA-PET-CT Ganzkoerper  primaer mit KM-57236
+FDG,train,normal,fdg_38a374d01a_05-24-2007-NA-PET-CT Ganzkoerper  primaer mit KM-60625
+FDG,train,normal,fdg_390129c0d2_04-27-2007-NA-PET-CT Ganzkoerper  primaer mit KM-28147
+FDG,train,normal,fdg_39eca178a1_06-08-2003-NA-PET-CT Ganzkoerper  primaer mit KM-91097
+FDG,train,normal,fdg_3a40a26443_10-02-2005-NA-PET-CT Ganzkoerper  primaer mit KM-43565
+FDG,train,normal,fdg_3b14690fce_09-07-2002-NA-PET-CT Ganzkoerper  primaer mit KM-38312
+FDG,train,normal,fdg_3b2a4af482_01-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-86609
+FDG,train,normal,fdg_3bce0eb7aa_06-03-2007-NA-PET-CT Ganzkoerper  primaer mit KM-45104
+FDG,train,normal,fdg_3c94a00f90_05-11-2007-NA-PET-CT Ganzkoerper  primaer mit KM-83405
+FDG,train,normal,fdg_3cd49210eb_12-29-2002-NA-PET-CT Ganzkoerper  primaer mit KM-16881
+FDG,train,normal,fdg_3d6f425a76_07-22-2002-NA-PET-CT Ganzkoerper  primaer mit KM-37622
+FDG,train,normal,fdg_3d8b79d739_11-28-2004-NA-PET-CT Ganzkoerper  primaer mit KM-35511
+FDG,train,normal,fdg_3f3df20439_05-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-26210
+FDG,train,normal,fdg_402c061122_02-22-2003-NA-PET-CT Ganzkoerper nativ-88656
+FDG,train,normal,fdg_402c061122_08-25-2003-NA-PET-CT Ganzkoerper nativ-22953
+FDG,train,normal,fdg_404f8c732f_06-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-44688
+FDG,train,normal,fdg_4095c12e2d_11-30-2006-NA-PET-CT Ganzkoerper  primaer mit KM-93702
+FDG,train,normal,fdg_411801de5a_08-25-2002-NA-PET-CT Ganzkoerper  primaer mit KM-89775
+FDG,train,normal,fdg_41bd54f97a_03-25-2007-NA-PET-CT Ganzkoerper  primaer mit KM-02055
+FDG,train,normal,fdg_41f4d41517_11-13-2004-NA-PET-CT Ganzkoerper  primaer mit KM-79881
+FDG,train,normal,fdg_448225c237_01-16-2006-NA-PET-CT Ganzkoerper  primaer mit KM-96439
+FDG,train,normal,fdg_44bf7dc508_07-25-2002-NA-PET-CT Ganzkoerper  primaer mit KM-41879
+FDG,train,normal,fdg_44cfacfd6e_04-15-2007-NA-PET-CT Ganzkoerper  primaer mit KM-69456
+FDG,train,normal,fdg_44d6ba6772_07-13-2003-NA-PET-CT Teilkoerper  primaer mit KM-66477
+FDG,train,normal,fdg_4760c0139a_01-26-2006-NA-PET-CT Ganzkoerper  primaer mit KM-28262
+FDG,train,normal,fdg_4785066413_08-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-27776
+FDG,train,normal,fdg_47f4460050_08-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-39942
+FDG,train,normal,fdg_48a34ccdf0_02-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-78651
+FDG,train,normal,fdg_48c70dc4a3_04-13-2007-NA-PET-CT Ganzkoerper  primaer mit KM-01170
+FDG,train,normal,fdg_48d5467561_01-27-2006-NA-PET-CT Ganzkoerper  primaer mit KM-13285
+FDG,train,normal,fdg_48d5467561_10-28-2005-NA-PET-CT Ganzkoerper  primaer mit KM-70383
+FDG,train,normal,fdg_4a0d2e5166_11-24-2006-NA-PET-CT Teilkoerper  primaer mit KM-72298
+FDG,train,normal,fdg_4bab91dccd_01-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-29572
+FDG,train,normal,fdg_4cc808d16f_06-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-36881
+FDG,train,normal,fdg_4e3d83bfe3_09-29-2003-NA-PET-CT Ganzkoerper nativ u. mit KM-11805
+FDG,train,normal,fdg_4ea806706c_10-30-2003-NA-PET-CT Ganzkoerper  primaer mit KM-87631
+FDG,train,normal,fdg_4ef69de4e1_10-25-2002-NA-PET-CT Teilkoerper  primaer mit KM-18049
+FDG,train,normal,fdg_4f6ff86453_08-25-2006-NA-PET-CT Ganzkoerper  primaer mit KM-68065
+FDG,train,normal,fdg_5109748328_08-03-2002-NA-PET-CT Ganzkoerper  primaer mit KM-85229
+FDG,train,normal,fdg_515c40c4a6_07-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-06231
+FDG,train,normal,fdg_52f84711a5_04-01-2006-NA-PET-CT Teilkoerper  primaer mit KM-59163
+FDG,train,normal,fdg_5420205a5f_12-07-2006-NA-PET-CT Ganzkoerper  primaer mit KM-99033
+FDG,train,normal,fdg_544676de40_12-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-44814
+FDG,train,normal,fdg_54977a7e76_02-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-77235
+FDG,train,normal,fdg_54bed1d98f_05-24-2003-NA-PET-CT Ganzkoerper nativ-15731
+FDG,train,normal,fdg_55819a54c2_04-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-69186
+FDG,train,normal,fdg_55d55902c6_05-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-26216
+FDG,train,normal,fdg_562294be56_04-28-2003-NA-PET-CT Ganzkoerper  primaer mit KM-92374
+FDG,train,normal,fdg_562294be56_11-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-29285
+FDG,train,normal,fdg_572fca6b44_05-23-2005-NA-PET-CT Ganzkoerper  primaer mit KM-19541
+FDG,train,normal,fdg_57c05962c1_09-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-07341
+FDG,train,normal,fdg_58f276897e_06-19-2005-NA-PET-CT Ganzkoerper  primaer mit KM-96129
+FDG,train,normal,fdg_591b3025ff_11-13-2004-NA-PET-CT Ganzkoerper  primaer mit KM-80221
+FDG,train,normal,fdg_5951afb86e_03-17-2006-NA-PET-CT Ganzkoerper nativ-68179
+FDG,train,normal,fdg_595975bc57_03-10-2006-NA-PET-CT Ganzkoerper  primaer mit KM-47727
+FDG,train,normal,fdg_5a274a0f26_11-08-2004-NA-PET-CT Ganzkoerper  primaer mit KM-16422
+FDG,train,normal,fdg_5ac4fd9091_11-14-2004-NA-PET-CT Ganzkoerper  primaer mit KM-54461
+FDG,train,normal,fdg_5b0aa4e971_09-10-2006-NA-PET-CT Ganzkoerper  primaer mit KM-53737
+FDG,train,normal,fdg_5b10c3f524_09-12-2002-NA-PET-CT Ganzkoerper  primaer mit KM-40542
+FDG,train,normal,fdg_5bd311a5e9_09-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-27550
+FDG,train,normal,fdg_5c57a98a43_02-24-2005-NA-PET-CT Ganzkoerper  primaer mit KM-15963
+FDG,train,normal,fdg_5e339b2ecf_04-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-97964
+FDG,train,normal,fdg_5e339b2ecf_05-27-2006-NA-PET-CT Ganzkoerper  primaer mit KM-41089
+FDG,train,normal,fdg_5e339b2ecf_11-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-39829
+FDG,train,normal,fdg_5e81863014_10-18-2002-NA-PET-CT Ganzkoerper  primaer mit KM-56073
+FDG,train,normal,fdg_5fa9d9a820_03-24-2003-NA-PET-CT Ganzkoerper nativ-75918
+FDG,train,normal,fdg_5fa9d9a820_09-13-2003-NA-PET-CT Ganzkoerper nativ-36159
+FDG,train,normal,fdg_5fa9d9a820_09-15-2002-NA-PET-CT Ganzkoerper nativ-75551
+FDG,train,normal,fdg_5fa9d9a820_09-27-2004-NA-PET-CT Ganzkoerper nativ-86237
+FDG,train,normal,fdg_607c1b38e3_04-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-59817
+FDG,train,normal,fdg_61d5bc58fc_06-15-2007-NA-PET-CT Ganzkoerper  primaer mit KM-90966
+FDG,train,normal,fdg_61d5bc58fc_06-23-2006-NA-PET-CT Ganzkoerper  primaer mit KM-82410
+FDG,train,normal,fdg_61d5bc58fc_12-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-78550
+FDG,train,normal,fdg_62a78a061f_08-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-87956
+FDG,train,normal,fdg_62b114e09b_06-09-2003-NA-PET-CT Ganzkoerper  primaer mit KM-80184
+FDG,train,normal,fdg_63464433c8_01-04-2003-NA-PET-CT Ganzkoerper  primaer mit KM-02056
+FDG,train,normal,fdg_64aff75516_10-16-2005-NA-PET-CT Ganzkoerper  primaer mit KM-66236
+FDG,train,normal,fdg_64c0cba177_08-07-2006-NA-PET-CT Teilkoerper  primaer mit KM-88504
+FDG,train,normal,fdg_674c49778c_12-22-2002-NA-PET-CT Ganzkoerper  primaer mit KM-47501
+FDG,train,normal,fdg_68ef307665_05-16-2003-NA-PET-CT Ganzkoerper  primaer mit KM-38550
+FDG,train,normal,fdg_69606f6a25_08-13-2006-NA-PET-CT Ganzkoerper  primaer mit KM-06412
+FDG,train,normal,fdg_69aa8dbfd2_05-24-2003-NA-PET-CT Teilkoerper nativ-05834
+FDG,train,normal,fdg_6b177a3c28_06-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-89194
+FDG,train,normal,fdg_6b20c7eabb_07-31-2003-NA-PET-CT Teilkoerper  primaer mit KM-89480
+FDG,train,normal,fdg_6d62e15c29_08-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-72408
+FDG,train,normal,fdg_6dd36a2c19_11-28-2003-NA-PET-CT Ganzkoerper nativ-34848
+FDG,train,normal,fdg_6e1dba94e8_11-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-36676
+FDG,train,normal,fdg_71ac560ffe_03-19-2007-NA-PET-CT Ganzkoerper  primaer mit KM-20185
+FDG,train,normal,fdg_71ae114917_04-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-89747
+FDG,train,normal,fdg_7255ccbcf4_06-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-75929
+FDG,train,normal,fdg_72725f2bda_07-06-2007-NA-PET-CT Ganzkoerper  primaer mit KM-20241
+FDG,train,normal,fdg_72d2d6de52_08-05-2005-NA-PET-CT Teilkoerper  primaer mit KM-55761
+FDG,train,normal,fdg_7365362464_03-22-2007-NA-PET-CT Ganzkoerper  primaer mit KM-59710
+FDG,train,normal,fdg_741f6130ed_11-28-2004-NA-PET-CT Teilkoerper  primaer mit KM-17962
+FDG,train,normal,fdg_75046e0c12_10-29-2004-NA-PET-CT Ganzkoerper  primaer mit KM-48249
+FDG,train,normal,fdg_75210090cd_07-02-2005-NA-PET-CT Ganzkoerper  primaer mit KM-41469
+FDG,train,normal,fdg_75d1080946_07-28-2003-NA-PET-CT Ganzkoerper  primaer mit KM-72389
+FDG,train,normal,fdg_75d5e740f0_07-11-2002-NA-PET-CT Teilkoerper  primaer mit KM-73333
+FDG,train,normal,fdg_75e42ff05f_09-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-21375
+FDG,train,normal,fdg_777fa0ba88_04-07-2003-NA-PET-CT Teilkoerper  primaer mit KM-31863
+FDG,train,normal,fdg_777fa0ba88_11-04-2002-NA-PET-CT Teilkoerper  primaer mit KM-03413
+FDG,train,normal,fdg_78b89bc739_11-08-2004-NA-PET-CT Ganzkoerper  primaer mit KM-17334
+FDG,train,normal,fdg_7978e9fe62_03-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-85763
+FDG,train,normal,fdg_7a262070a9_11-25-2005-NA-PET-CT Ganzkoerper  primaer mit KM-58120
+FDG,train,normal,fdg_7a3a27371a_04-13-2006-NA-PET-CT Ganzkoerper  primaer mit KM-47449
+FDG,train,normal,fdg_7abe274c10_09-21-2006-NA-PET-CT Ganzkoerper  primaer mit KM-21377
+FDG,train,normal,fdg_7b9d625330_11-17-2002-NA-PET-CT Ganzkoerper  primaer mit KM-75418
+FDG,train,normal,fdg_7c1e6175e0_01-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-42498
+FDG,train,normal,fdg_7c96c4626d_06-30-2003-NA-PET-CT Ganzkoerper  primaer mit KM-22056
+FDG,train,normal,fdg_7cfaf65584_10-28-2006-NA-PET-CT Ganzkoerper  primaer mit KM-65508
+FDG,train,normal,fdg_7d8aa1e94d_10-04-2002-NA-PET-CT Ganzkoerper  primaer mit KM-89111
+FDG,train,normal,fdg_7e56b0b62c_05-27-2006-NA-PET-CT Ganzkoerper  primaer mit KM-57089
+FDG,train,normal,fdg_7ee7610b9e_01-21-2006-NA-PET-CT Ganzkoerper  primaer mit KM-58977
+FDG,train,normal,fdg_7ef5343426_05-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-51720
+FDG,train,normal,fdg_80b8393c44_07-22-2002-NA-PET-CT Teilkoerper  primaer mit KM-92543
+FDG,train,normal,fdg_80f21e1ed0_11-12-2006-NA-PET-CT Ganzkoerper  primaer mit KM-60752
+FDG,train,normal,fdg_80f7760f65_11-14-2005-NA-PET-CT Ganzkoerper nativ u. mit KM-03423
+FDG,train,normal,fdg_81debf13a1_03-09-2006-NA-PET-CT Ganzkoerper  primaer mit KM-10303
+FDG,train,normal,fdg_8311aeddb9_11-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-31618
+FDG,train,normal,fdg_8311aeddb9_12-16-2005-NA-PET-CT Ganzkoerper  primaer mit KM-57155
+FDG,train,normal,fdg_83e4c5b578_03-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-45776
+FDG,train,normal,fdg_846c1af245_12-06-2002-NA-PET-CT Ganzkoerper  primaer mit KM-40971
+FDG,train,normal,fdg_855c7fca12_07-27-2006-NA-PET-CT Ganzkoerper  primaer mit KM-14836
+FDG,train,normal,fdg_85b69fed1c_01-21-2006-NA-PET-CT Ganzkoerper  primaer mit KM-08512
+FDG,train,normal,fdg_86153b2974_03-19-2006-NA-PET-CT Ganzkoerper  primaer mit KM-79492
+FDG,train,normal,fdg_86153b2974_04-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-66144
+FDG,train,normal,fdg_86153b2974_10-02-2005-NA-PET-CT Ganzkoerper  primaer mit KM-13514
+FDG,train,normal,fdg_86153b2974_10-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-83783
+FDG,train,normal,fdg_87afc291ec_01-26-2006-NA-PET-CT Ganzkoerper  primaer mit KM-76998
+FDG,train,normal,fdg_87afc291ec_07-20-2003-NA-PET-CT Ganzkoerper nativ-60370
+FDG,train,normal,fdg_8838c53a63_05-22-2005-NA-PET-CT Ganzkoerper  primaer mit KM-35455
+FDG,train,normal,fdg_8af3757198_12-03-2006-NA-PET-CT Teilkoerper  primaer mit KM-86910
+FDG,train,normal,fdg_8b14e6a819_01-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-76427
+FDG,train,normal,fdg_8b40e356dc_06-18-2007-NA-PET-CT Ganzkoerper nativ u. mit KM-04076
+FDG,train,normal,fdg_8b714a64e7_05-17-2007-NA-PET-CT Ganzkoerper  primaer mit KM-38953
+FDG,train,normal,fdg_8b73608326_04-04-2003-NA-PET-CT Teilkoerper nativ-68066
+FDG,train,normal,fdg_8bebb676bf_12-20-2002-NA-PET-CT Ganzkoerper  primaer mit KM-96920
+FDG,train,normal,fdg_8bf08c9a42_06-09-2006-NA-PET-CT Ganzkoerper  primaer mit KM-26861
+FDG,train,normal,fdg_8c5d99b459_05-04-2007-NA-PET-CT Ganzkoerper  primaer mit KM-16657
+FDG,train,normal,fdg_8de70b5cd7_07-22-2002-NA-PET-CT Ganzkoerper  primaer mit KM-09110
+FDG,train,normal,fdg_8f2878df50_02-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-89268
+FDG,train,normal,fdg_8fea5f0537_09-26-2005-NA-PET-CT Teilkoerper  primaer mit KM-33574
+FDG,train,normal,fdg_90d668ed29_06-07-2003-NA-PET-CT Ganzkoerper  primaer mit KM-12980
+FDG,train,normal,fdg_92c3de23f5_10-08-2005-NA-PET-CT Ganzkoerper  primaer mit KM-07499
+FDG,train,normal,fdg_93132553f6_08-12-2002-NA-PET-CT Ganzkoerper  primaer mit KM-51100
+FDG,train,normal,fdg_94cc0dac49_03-10-2006-NA-PET-CT Ganzkoerper  primaer mit KM-53966
+FDG,train,normal,fdg_956520090b_11-01-2003-NA-PET-CT Ganzkoerper  primaer mit KM-86141
+FDG,train,normal,fdg_960c5f4262_01-16-2003-NA-Unspecified CT-00303
+FDG,train,normal,fdg_960c5f4262_02-25-2005-NA-Unspecified CT ABDOMEN-99933
+FDG,train,normal,fdg_96e7a3ab28_06-14-2007-NA-PET-CT Ganzkoerper nativ-34864
+FDG,train,normal,fdg_97320b0b58_07-28-2005-NA-PET-CT Ganzkoerper  primaer mit KM-33245
+FDG,train,normal,fdg_9860ffe82d_11-19-2004-NA-PET-CT Ganzkoerper  primaer mit KM-95403
+FDG,train,normal,fdg_98cd91d44e_09-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-87006
+FDG,train,normal,fdg_9902caa7ec_08-13-2006-NA-PET-CT Ganzkoerper  primaer mit KM-17819
+FDG,train,normal,fdg_993d40ea7e_12-25-2005-NA-PET-CT Ganzkoerper  primaer mit KM-79346
+FDG,train,normal,fdg_9a2bfe901f_08-06-2005-NA-PET-CT Ganzkoerper  primaer mit KM-57085
+FDG,train,normal,fdg_9a418f3b3a_05-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-28692
+FDG,train,normal,fdg_9a66a81ad1_02-26-2005-NA-PET-CT Ganzkoerper  primaer mit KM-42006
+FDG,train,normal,fdg_9a66a81ad1_05-13-2006-NA-PET-CT Ganzkoerper  primaer mit KM-84406
+FDG,train,normal,fdg_9a83943958_08-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-73758
+FDG,train,normal,fdg_9ad7dffae6_05-22-2003-NA-PET-CT Ganzkoerper  primaer mit KM-96349
+FDG,train,normal,fdg_9b53627d23_02-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-98837
+FDG,train,normal,fdg_9b9d67b3ff_07-12-2003-NA-PET-CT Teilkoerper  primaer mit KM-95263
+FDG,train,normal,fdg_9c36b318e8_11-04-2006-NA-PET-CT Ganzkoerper  primaer mit KM-91815
+FDG,train,normal,fdg_9c68e484a7_08-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-11439
+FDG,train,normal,fdg_9d97ac5d4d_12-12-2004-NA-PET-CT Ganzkoerper  primaer mit KM-99586
+FDG,train,normal,fdg_9e864bb710_09-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-82476
+FDG,train,normal,fdg_9f206193d3_08-04-2003-NA-PET-CT Ganzkoerper  primaer mit KM-09043
+FDG,train,normal,fdg_9f491f1481_02-12-2006-NA-PET-CT Ganzkoerper  primaer mit KM-19458
+FDG,train,normal,fdg_9f6e8b1b43_11-16-2002-NA-PET-CT Ganzkoerper nativ-64835
+FDG,train,normal,fdg_a09210d96b_12-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-41079
+FDG,train,normal,fdg_a19c2a0c65_03-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-55038
+FDG,train,normal,fdg_a1d93ebc74_09-01-2003-NA-PET-CT Teilkoerper nativ-67659
+FDG,train,normal,fdg_a21200dcba_03-10-2005-NA-PET-CT Ganzkoerper  primaer mit KM-40542
+FDG,train,normal,fdg_a22ec7f62b_06-30-2007-NA-PET-CT Ganzkoerper  primaer mit KM-42389
+FDG,train,normal,fdg_a25083ff81_08-28-2003-NA-PET-CT Ganzkoerper  primaer mit KM-20379
+FDG,train,normal,fdg_a2676f03c0_05-09-2003-NA-PET-CT Ganzkoerper  primaer mit KM-90793
+FDG,train,normal,fdg_a37c4e231f_12-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-39859
+FDG,train,normal,fdg_a3ce52b2a8_10-19-2002-NA-PET-CT Ganzkoerper  primaer mit KM-28693
+FDG,train,normal,fdg_a3ce52b2a8_11-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-48149
+FDG,train,normal,fdg_a41d59682f_09-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-76863
+FDG,train,normal,fdg_a4a66c4fa7_07-07-2006-NA-PET-CT Ganzkoerper  primaer mit KM-13569
+FDG,train,normal,fdg_a4cd2b10de_10-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-78514
+FDG,train,normal,fdg_a57bd6b006_11-09-2002-NA-PET-CT Ganzkoerper  primaer mit KM-13048
+FDG,train,normal,fdg_a627fc68a1_02-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-74771
+FDG,train,normal,fdg_a87dda9193_01-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-56863
+FDG,train,normal,fdg_a8a5e96821_03-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-81737
+FDG,train,normal,fdg_a90955352e_05-16-2003-NA-PET-CT Ganzkoerper  primaer mit KM-28986
+FDG,train,normal,fdg_a933c9af60_09-19-2002-NA-PET-CT Ganzkoerper nativ-00786
+FDG,train,normal,fdg_aaf2c3aa12_12-05-2002-NA-PET-CT Ganzkoerper  primaer mit KM-42067
+FDG,train,normal,fdg_ac700ab4db_12-04-2004-NA-PET-CT Ganzkoerper  primaer mit KM-73358
+FDG,train,normal,fdg_adc49adb3d_09-22-2002-NA-PET-CT Ganzkoerper  primaer mit KM-59119
+FDG,train,normal,fdg_ae46202abb_02-28-2003-NA-PET-CT Ganzkoerper  primaer mit KM-77748
+FDG,train,normal,fdg_ae4dcc5dd3_10-08-2004-NA-PET-CT Teilkoerper  primaer mit KM-60181
+FDG,train,normal,fdg_ae6a37a9d6_02-18-2006-NA-PET-CT Ganzkoerper nativ-18818
+FDG,train,normal,fdg_ae6a37a9d6_09-13-2003-NA-PET-CT Ganzkoerper nativ-87760
+FDG,train,normal,fdg_ae6a37a9d6_09-15-2002-NA-PET-CT Ganzkoerper nativ-25113
+FDG,train,normal,fdg_ae96f738c0_09-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-60169
+FDG,train,normal,fdg_af119148fe_12-05-2002-NA-PET-CT Ganzkoerper  primaer mit KM-32785
+FDG,train,normal,fdg_af547fa618_03-11-2006-NA-PET-CT Ganzkoerper  primaer mit KM-11358
+FDG,train,normal,fdg_b0e002e974_03-11-2007-NA-PET-CT Ganzkoerper  primaer mit KM-27242
+FDG,train,normal,fdg_b0e002e974_04-02-2005-NA-PET-CT Ganzkoerper  primaer mit KM-74530
+FDG,train,normal,fdg_b0e002e974_09-23-2005-NA-PET-CT Ganzkoerper  primaer mit KM-06465
+FDG,train,normal,fdg_b1de3d4248_11-20-2003-NA-PET-CT Ganzkoerper  primaer mit KM-61599
+FDG,train,normal,fdg_b2f82ed4b9_04-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-26753
+FDG,train,normal,fdg_b3e923029c_07-19-2003-NA-PET-CT Ganzkoerper  primaer mit KM-84735
+FDG,train,normal,fdg_b3e923029c_11-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-64843
+FDG,train,normal,fdg_b41bc7c1e5_11-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-32035
+FDG,train,normal,fdg_b4247b8ecd_05-27-2007-NA-PET-CT Ganzkoerper  primaer mit KM-57904
+FDG,train,normal,fdg_b42adab18e_09-05-2003-NA-PET-CT Ganzkoerper  primaer mit KM-60746
+FDG,train,normal,fdg_b4e5c1047c_10-10-2004-NA-PET-CT Ganzkoerper  primaer mit KM-42556
+FDG,train,normal,fdg_b5923963ac_06-02-2007-NA-PET-CT Ganzkoerper  primaer mit KM-59935
+FDG,train,normal,fdg_b621742469_11-04-2004-NA-PET-CT Ganzkoerper  primaer mit KM-74522
+FDG,train,normal,fdg_b62864161e_07-28-2002-NA-PET-CT Ganzkoerper  primaer mit KM-41034
+FDG,train,normal,fdg_b663adb148_06-21-2007-NA-PET-CT Ganzkoerper  primaer mit KM-71959
+FDG,train,normal,fdg_b66ba83594_03-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-23908
+FDG,train,normal,fdg_b79961f3f6_07-07-2007-NA-PET-CT Ganzkoerper nativ-20368
+FDG,train,normal,fdg_b926177c87_10-10-2004-NA-PET-CT Ganzkoerper  primaer mit KM-99946
+FDG,train,normal,fdg_ba81e4b04b_12-02-2005-NA-PET-CT Ganzkoerper  primaer mit KM-51905
+FDG,train,normal,fdg_bd76c8d299_10-25-2002-NA-PET-CT Ganzkoerper  primaer mit KM-51077
+FDG,train,normal,fdg_be0d3c767e_05-29-2006-NA-PET-CT Ganzkoerper nativ-57783
+FDG,train,normal,fdg_bef465b4ad_05-04-2007-NA-PET-CT Ganzkoerper  primaer mit KM-73031
+FDG,train,normal,fdg_bfd89440db_03-11-2007-NA-PET-CT Ganzkoerper  primaer mit KM-10321
+FDG,train,normal,fdg_c018b45a49_11-26-2006-NA-PET-CT Ganzkoerper  primaer mit KM-81137
+FDG,train,normal,fdg_c094a24c03_01-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-87666
+FDG,train,normal,fdg_c094a24c03_03-04-2007-NA-PET-CT Ganzkoerper  primaer mit KM-67291
+FDG,train,normal,fdg_c10f48b173_11-27-2004-NA-PET-CT Ganzkoerper  primaer mit KM-67287
+FDG,train,normal,fdg_c1c9e78e0e_05-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-27207
+FDG,train,normal,fdg_c227131152_10-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-44758
+FDG,train,normal,fdg_c2b776974a_05-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-17516
+FDG,train,normal,fdg_c2ffda4725_09-19-2003-NA-PET-CT Teilkoerper  primaer mit KM-27018
+FDG,train,normal,fdg_c32e1daf9b_02-02-2003-NA-PET-CT Ganzkoerper  primaer mit KM-73090
+FDG,train,normal,fdg_c38b168f1a_04-15-2006-NA-PET-CT Ganzkoerper  primaer mit KM-47644
+FDG,train,normal,fdg_c58b637e17_06-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-16929
+FDG,train,normal,fdg_c5a143a604_08-12-2006-NA-PET-CT Ganzkoerper  primaer mit KM-37820
+FDG,train,normal,fdg_c6730783de_01-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-13754
+FDG,train,normal,fdg_c787334539_01-05-2003-NA-PET-CT Ganzkoerper  primaer mit KM-93319
+FDG,train,normal,fdg_c7dc6f848c_02-02-2006-NA-PET-CT Ganzkoerper  primaer mit KM-41299
+FDG,train,normal,fdg_c7fd7e3e30_11-13-2003-NA-PET-CT Ganzkoerper nativ u. mit KM-28525
+FDG,train,normal,fdg_c852dfc0a5_07-26-2002-NA-PET-CT Ganzkoerper  primaer mit KM-15871
+FDG,train,normal,fdg_c9f1b9980f_09-15-2003-NA-PET-CT Ganzkoerper  primaer mit KM-57516
+FDG,train,normal,fdg_ca16242e89_09-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-92869
+FDG,train,normal,fdg_ca29501275_11-04-2004-NA-PET-CT Ganzkoerper  primaer mit KM-05940
+FDG,train,normal,fdg_ca62984a81_08-07-2003-NA-PET-CT Ganzkoerper  primaer mit KM-24067
+FDG,train,normal,fdg_ca9570a0eb_09-28-2002-NA-PET-CT Ganzkoerper  primaer mit KM-61774
+FDG,train,normal,fdg_cb240e6f0f_04-19-2007-NA-PET-CT Ganzkoerper  primaer mit KM-72397
+FDG,train,normal,fdg_cb83710e3d_03-10-2006-NA-PET-CT Ganzkoerper  primaer mit KM-91744
+FDG,train,normal,fdg_cbbc9e2879_06-28-2007-NA-PET-CT Ganzkoerper  primaer mit KM-35581
+FDG,train,normal,fdg_cbbc9e2879_08-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-27031
+FDG,train,normal,fdg_cc1698663a_10-15-2004-NA-PET-CT Ganzkoerper  primaer mit KM-19081
+FDG,train,normal,fdg_cc7cb73213_12-18-2004-NA-PET-CT Ganzkoerper nativ-86314
+FDG,train,normal,fdg_ccb9c375b2_10-01-2005-NA-PET-CT Ganzkoerper  primaer mit KM-48947
+FDG,train,normal,fdg_ccd8f5ff71_10-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-53232
+FDG,train,normal,fdg_cd50f3fec4_12-01-2002-NA-PET-CT Ganzkoerper  primaer mit KM-23292
+FDG,train,normal,fdg_cd9bdca46b_10-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-37268
+FDG,train,normal,fdg_ce0ffef966_05-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-69667
+FDG,train,normal,fdg_ce629e2993_01-13-2005-NA-PET-CT Ganzkoerper  primaer mit KM-38727
+FDG,train,normal,fdg_cf3725edf0_10-07-2005-NA-PET-CT Ganzkoerper  primaer mit KM-00765
+FDG,train,normal,fdg_d0086487f4_04-10-2003-NA-PET-CT Teilkoerper  primaer mit KM-03424
+FDG,train,normal,fdg_d098458d29_08-01-2003-NA-PET-CT Ganzkoerper  primaer mit KM-08899
+FDG,train,normal,fdg_d0ea6c975f_10-11-2002-NA-PET-CT Ganzkoerper  primaer mit KM-09558
+FDG,train,normal,fdg_d103e57f0e_12-12-2002-NA-PET-CT Ganzkoerper  primaer mit KM-63742
+FDG,train,normal,fdg_d1f456d229_09-01-2006-NA-PET-CT Ganzkoerper  primaer mit KM-50388
+FDG,train,normal,fdg_d325897ff4_05-10-2007-NA-PET-CT Ganzkoerper  primaer mit KM-19525
+FDG,train,normal,fdg_d325897ff4_07-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-12812
+FDG,train,normal,fdg_d325897ff4_11-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-60657
+FDG,train,normal,fdg_d32cf972af_03-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-81075
+FDG,train,normal,fdg_d3d3b7d4ff_08-31-2006-NA-PET-CT Ganzkoerper  primaer mit KM-95335
+FDG,train,normal,fdg_d3f13dff4b_08-24-2003-NA-Unspecified CT ABDOMEN-55333
+FDG,train,normal,fdg_d472033d3b_09-28-2002-NA-PET-CT Ganzkoerper nativ-51450
+FDG,train,normal,fdg_d4a08e4bde_03-16-2006-NA-PET-CT Ganzkoerper  primaer mit KM-65529
+FDG,train,normal,fdg_d4d3d7dfc1_09-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-74897
+FDG,train,normal,fdg_d5e2aa7feb_04-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-69127
+FDG,train,normal,fdg_d626611daf_04-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-63001
+FDG,train,normal,fdg_d626611daf_06-19-2005-NA-PET-CT Ganzkoerper  primaer mit KM-37237
+FDG,train,normal,fdg_d626611daf_10-02-2003-NA-PET-CT Ganzkoerper  primaer mit KM-36435
+FDG,train,normal,fdg_d626611daf_11-12-2004-NA-PET-CT Ganzkoerper  primaer mit KM-09149
+FDG,train,normal,fdg_d64d6a87c8_12-18-2004-NA-PET-CT Teilkoerper  primaer mit KM-81875
+FDG,train,normal,fdg_d6a48a629d_03-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-61967
+FDG,train,normal,fdg_d6a48a629d_07-27-2002-NA-PET-CT Ganzkoerper  primaer mit KM-74240
+FDG,train,normal,fdg_d6b2218bf3_12-18-2004-NA-PET-CT Ganzkoerper  primaer mit KM-87440
+FDG,train,normal,fdg_d8e3aa97a0_05-19-2005-NA-PET-CT Ganzkoerper  primaer mit KM-76076
+FDG,train,normal,fdg_da4ce0da01_06-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-85721
+FDG,train,normal,fdg_dae86b88e2_06-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-48447
+FDG,train,normal,fdg_db3bac356a_08-21-2005-NA-PET-CT Ganzkoerper  primaer mit KM-65965
+FDG,train,normal,fdg_dc3437c9b9_11-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-60759
+FDG,train,normal,fdg_dd6165ae36_06-01-2006-NA-PET-CT Ganzkoerper  primaer mit KM-08084
+FDG,train,normal,fdg_dd887591a9_05-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-16620
+FDG,train,normal,fdg_dec9ff6a91_03-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-15283
+FDG,train,normal,fdg_ded50b1e68_02-09-2006-NA-PET-CT Ganzkoerper  primaer mit KM-93797
+FDG,train,normal,fdg_e00c98b415_10-19-2002-NA-PET-CT Ganzkoerper  primaer mit KM-86450
+FDG,train,normal,fdg_e09a20d8fc_03-16-2006-NA-PET-CT Ganzkoerper  primaer mit KM-62436
+FDG,train,normal,fdg_e0a7ccecad_01-28-2006-NA-PET-CT Ganzkoerper  primaer mit KM-43859
+FDG,train,normal,fdg_e0fdc6212a_05-29-2003-NA-PET-CT Ganzkoerper  primaer mit KM-28262
+FDG,train,normal,fdg_e1a5b05186_02-27-2005-NA-PET-CT Ganzkoerper  primaer mit KM-36173
+FDG,train,normal,fdg_e207c7a1a4_12-23-2005-NA-PET-CT Teilkoerper  primaer mit KM-37422
+FDG,train,normal,fdg_e2309b8f92_06-03-2007-NA-PET-CT Ganzkoerper  primaer mit KM-14588
+FDG,train,normal,fdg_e344879c2e_03-08-2007-NA-PET-CT Ganzkoerper  primaer mit KM-74906
+FDG,train,normal,fdg_e344879c2e_11-17-2006-NA-PET-CT Ganzkoerper  primaer mit KM-33234
+FDG,train,normal,fdg_e4e5baf901_02-14-2005-NA-PET-CT Ganzkoerper  primaer mit KM-75290
+FDG,train,normal,fdg_e4e99dbb47_07-17-2005-NA-PET-CT Ganzkoerper  primaer mit KM-52196
+FDG,train,normal,fdg_e52eca67d7_03-13-2006-NA-PET-CT Ganzkoerper nativ-86848
+FDG,train,normal,fdg_e5c7be07a8_04-08-2005-NA-PET-CT Ganzkoerper  primaer mit KM-61301
+FDG,train,normal,fdg_e5d50c5569_08-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-02506
+FDG,train,normal,fdg_e5e1918765_07-24-2003-NA-PET-CT Ganzkoerper  primaer mit KM-69923
+FDG,train,normal,fdg_e664932bbc_06-09-2007-NA-PET-CT Ganzkoerper  primaer mit KM-68140
+FDG,train,normal,fdg_e68c4577d8_05-25-2007-NA-PET-CT Ganzkoerper nativ-04338
+FDG,train,normal,fdg_e6a91fef70_03-02-2006-NA-PET-CT Ganzkoerper  primaer mit KM-65080
+FDG,train,normal,fdg_e6b8b963b2_12-22-2006-NA-PET-CT Ganzkoerper  primaer mit KM-63791
+FDG,train,normal,fdg_e6f6c84ec5_11-05-2005-NA-PET-CT Ganzkoerper  primaer mit KM-82117
+FDG,train,normal,fdg_e8624bab41_07-07-2007-NA-PET-CT Ganzkoerper  primaer mit KM-38521
+FDG,train,normal,fdg_e90a287d09_08-22-2002-NA-PET-CT Ganzkoerper nativ-44603
+FDG,train,normal,fdg_e9feb1135e_07-01-2005-NA-PET-CT Ganzkoerper  primaer mit KM-42484
+FDG,train,normal,fdg_e9feb1135e_09-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-13606
+FDG,train,normal,fdg_ebaa30ba2e_04-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-69806
+FDG,train,normal,fdg_eca59074b9_07-20-2002-NA-PET-CT Ganzkoerper  primaer mit KM-73521
+FDG,train,normal,fdg_eda00de6b0_06-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-48362
+FDG,train,normal,fdg_eee2ede9ad_11-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-07089
+FDG,train,normal,fdg_f068e22258_05-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-71238
+FDG,train,normal,fdg_f082a3d319_11-08-2004-NA-PET-CT Ganzkoerper  primaer mit KM-31336
+FDG,train,normal,fdg_f0a1a38a3b_03-27-2005-NA-PET-CT Ganzkoerper  primaer mit KM-38725
+FDG,train,normal,fdg_f0e1b89b41_05-17-2007-NA-PET-CT Ganzkoerper  primaer mit KM-23556
+FDG,train,normal,fdg_f1594a7d8a_04-25-2003-NA-PET-CT Ganzkoerper  primaer mit KM-44309
+FDG,train,normal,fdg_f4a5ebd915_10-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-06836
+FDG,train,normal,fdg_f603eeceba_03-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-29929
+FDG,train,normal,fdg_f6295a93a6_10-09-2006-NA-PET-CT Ganzkoerper  primaer mit KM-47400
+FDG,train,normal,fdg_f650c87621_12-08-2005-NA-PET-CT Ganzkoerper  primaer mit KM-18719
+FDG,train,normal,fdg_f75d25523c_09-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-56532
+FDG,train,normal,fdg_f7a9267a69_11-01-2002-NA-PET-CT Ganzkoerper nativ-75431
+FDG,train,normal,fdg_f8314eb3f7_03-14-2003-NA-PET-CT Ganzkoerper nativ-46438
+FDG,train,normal,fdg_f8314eb3f7_09-20-2003-NA-PET-CT Ganzkoerper nativ-98309
+FDG,train,normal,fdg_f8aac0e202_07-30-2006-NA-PET-CT Ganzkoerper  primaer mit KM-85987
+FDG,train,normal,fdg_f8de0cde56_12-05-2005-NA-PET-CT Ganzkoerper  primaer mit KM-01576
+FDG,train,normal,fdg_fa45f610c4_10-07-2004-NA-PET-CT Ganzkoerper  primaer mit KM-25192
+FDG,train,normal,fdg_fc0389a486_05-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-25868
+FDG,train,normal,fdg_fde79b6aa9_02-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-88403
+FDG,train,normal,fdg_fe705ea1cc_04-27-2003-NA-Unspecified CT ABDOMEN-47025
+FDG,train,normal,fdg_ff1451316e_03-31-2003-NA-PET-CT Ganzkoerper  primaer mit KM-22165
+FDG,train,normal,fdg_ff39795341_09-22-2005-NA-PET-CT Ganzkoerper  primaer mit KM-98939
+FDG,test,normal,fdg_0410759456_11-07-2002-NA-PET-CT Ganzkoerper  primaer mit KM-75415
+FDG,test,normal,fdg_07fec0d985_05-04-2006-NA-PET-CT Ganzkoerper  primaer mit KM-11312
+FDG,test,normal,fdg_080922db5a_01-28-2006-NA-PET-CT Teilkoerper  primaer mit KM-83609
+FDG,test,normal,fdg_0af7ffe12a_08-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-96698
+FDG,test,normal,fdg_0c13e4df10_10-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-89759
+FDG,test,normal,fdg_1553bd8c8f_06-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-72421
+FDG,test,normal,fdg_173b804eda_10-11-2004-NA-PET-CT Ganzkoerper nativ-64205
+FDG,test,normal,fdg_1a90052cb2_09-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-80674
+FDG,test,normal,fdg_1ac497ed9d_10-28-2004-NA-PET-CT Ganzkoerper  primaer mit KM-22078
+FDG,test,normal,fdg_1f2a4f4280_06-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-46988
+FDG,test,normal,fdg_2122b88719_09-09-2006-NA-Unspecified CT-98490
+FDG,test,normal,fdg_2428b44e92_03-22-2007-NA-PET-CT Ganzkoerper  primaer mit KM-30857
+FDG,test,normal,fdg_24cb79a92b_04-13-2003-NA-PET-CT Ganzkoerper nativ-59029
+FDG,test,normal,fdg_2716c9bfff_10-04-2003-NA-PET-CT Ganzkoerper  primaer mit KM-17239
+FDG,test,normal,fdg_2716c9bfff_10-31-2002-NA-PET-CT Ganzkoerper  primaer mit KM-60667
+FDG,test,normal,fdg_2791a0b3c2_08-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-72347
+FDG,test,normal,fdg_2ad62beb52_03-08-2003-NA-PET-CT Ganzkoerper  primaer mit KM-98926
+FDG,test,normal,fdg_30e2b83b74_04-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-85741
+FDG,test,normal,fdg_35de69968e_10-27-2006-NA-PET-CT Ganzkoerper  primaer mit KM-24640
+FDG,test,normal,fdg_38106fde84_02-13-2003-NA-PET-CT Ganzkoerper  primaer mit KM-54309
+FDG,test,normal,fdg_389462c0ac_03-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-96605
+FDG,test,normal,fdg_3cf68da275_03-20-2003-NA-PET-CT Ganzkoerper  primaer mit KM-37413
+FDG,test,normal,fdg_3f2ee0274d_09-16-2002-NA-PET-CT Ganzkoerper  primaer mit KM-19611
+FDG,test,normal,fdg_416d3b9b78_08-14-2006-NA-PET-CT Ganzkoerper  primaer mit KM-17835
+FDG,test,normal,fdg_437d2c96fe_11-16-2003-NA-PET-CT Teilkoerper nativ-51325
+FDG,test,normal,fdg_43c9c71b31_05-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-86948
+FDG,test,normal,fdg_4481687483_10-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-68961
+FDG,test,normal,fdg_44b95650c3_10-02-2003-NA-PET-CT Ganzkoerper  primaer mit KM-37785
+FDG,test,normal,fdg_44c04dcf65_10-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-99925
+FDG,test,normal,fdg_474d7af918_12-09-2004-NA-PET-CT Ganzkoerper  primaer mit KM-66154
+FDG,test,normal,fdg_48c70dc4a3_10-20-2006-NA-PET-CT Ganzkoerper  primaer mit KM-96001
+FDG,test,normal,fdg_4fb1817df3_06-06-2005-NA-PET-CT Ganzkoerper  primaer mit KM-07366
+FDG,test,normal,fdg_5001354a69_11-28-2002-NA-PET-CT Ganzkoerper  primaer mit KM-67929
+FDG,test,normal,fdg_53ccb9efbb_12-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-33641
+FDG,test,normal,fdg_544676de40_03-23-2007-NA-PET-CT Ganzkoerper  primaer mit KM-57333
+FDG,test,normal,fdg_55e3e62722_03-03-2007-NA-PET-CT Ganzkoerper  primaer mit KM-09791
+FDG,test,normal,fdg_562294be56_10-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-66544
+FDG,test,normal,fdg_6016a6c3af_07-01-2002-NA-PET-CT Ganzkoerper  primaer mit KM-97119
+FDG,test,normal,fdg_607c1b38e3_10-16-2006-NA-PET-CT Ganzkoerper  primaer mit KM-03164
+FDG,test,normal,fdg_61d5bc58fc_06-18-2005-NA-PET-CT Ganzkoerper  primaer mit KM-13784
+FDG,test,normal,fdg_631b419cef_11-23-2006-NA-PET-CT Ganzkoerper  primaer mit KM-73635
+FDG,test,normal,fdg_63508c679d_08-21-2005-NA-PET-CT Ganzkoerper  primaer mit KM-75693
+FDG,test,normal,fdg_642d6c78d6_09-10-2005-NA-PET-CT Ganzkoerper  primaer mit KM-47111
+FDG,test,normal,fdg_64aff75516_01-20-2006-NA-PET-CT Ganzkoerper  primaer mit KM-95123
+FDG,test,normal,fdg_6604b228c6_10-23-2004-NA-PET-CT Ganzkoerper  primaer mit KM-29934
+FDG,test,normal,fdg_69c90b6820_11-21-2005-NA-PET-CT Ganzkoerper  primaer mit KM-67571
+FDG,test,normal,fdg_69ee62b035_12-26-2002-NA-PET-CT Ganzkoerper  primaer mit KM-42071
+FDG,test,normal,fdg_78355d1d4f_01-23-2006-NA-PET-CT Ganzkoerper  primaer mit KM-63813
+FDG,test,normal,fdg_792d7b6ad0_04-04-2005-NA-PET-CT Teilkoerper  primaer mit KM-71581
+FDG,test,normal,fdg_7faf36a152_11-27-2005-NA-PET-CT Ganzkoerper  primaer mit KM-26480
+FDG,test,normal,fdg_80f7760f65_05-02-2005-NA-Unspecified CT ABDOMEN-33448
+FDG,test,normal,fdg_824c6a0014_12-18-2005-NA-PET-CT Ganzkoerper  primaer mit KM-51928
+FDG,test,normal,fdg_8eb3998417_07-03-2004-NA-PET-CT Ganzkoerper  primaer mit KM-37591
+FDG,test,normal,fdg_997d4ef9a7_07-22-2005-NA-PET-CT Ganzkoerper  primaer mit KM-14519
+FDG,test,normal,fdg_9a66a81ad1_10-21-2005-NA-PET-CT Ganzkoerper  primaer mit KM-71418
+FDG,test,normal,fdg_9b1bb2165a_10-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-15297
+FDG,test,normal,fdg_9d6e9223cc_11-16-2002-NA-Unspecified CT-30924
+FDG,test,normal,fdg_a1bc00ad60_08-10-2006-NA-PET-CT Ganzkoerper nativ-94184
+FDG,test,normal,fdg_a29cae0316_06-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-04681
+FDG,test,normal,fdg_a37b4bca43_06-23-2002-NA-PET-CT Ganzkoerper  primaer mit KM-47963
+FDG,test,normal,fdg_a4cb97ffc7_07-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-47854
+FDG,test,normal,fdg_a4ccc397a9_11-30-2002-NA-PET-CT Ganzkoerper  primaer mit KM-22361
+FDG,test,normal,fdg_a4cd2b10de_10-15-2006-NA-PET-CT Ganzkoerper  primaer mit KM-15665
+FDG,test,normal,fdg_a8a5e96821_09-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-49352
+FDG,test,normal,fdg_ad99263bec_01-29-2006-NA-PET-CT Ganzkoerper  primaer mit KM-06189
+FDG,test,normal,fdg_ae6a37a9d6_02-10-2005-NA-PET-CT Ganzkoerper nativ-52902
+FDG,test,normal,fdg_ae6a37a9d6_08-18-2005-NA-PET-CT Ganzkoerper nativ-80520
+FDG,test,normal,fdg_af119148fe_02-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-59730
+FDG,test,normal,fdg_af119148fe_10-05-2003-NA-PET-CT Ganzkoerper  primaer mit KM-60877
+FDG,test,normal,fdg_b1d6679284_05-28-2007-NA-PET-CT Ganzkoerper  primaer mit KM-34541
+FDG,test,normal,fdg_b41bc7c1e5_08-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-19480
+FDG,test,normal,fdg_b4247b8ecd_10-20-2006-NA-PET-CT Ganzkoerper  primaer mit KM-38148
+FDG,test,normal,fdg_b57e1c1f5f_06-25-2006-NA-PET-CT Ganzkoerper  primaer mit KM-85239
+FDG,test,normal,fdg_b92d7f441e_03-22-2007-NA-PET-CT Ganzkoerper  primaer mit KM-93813
+FDG,test,normal,fdg_bb564e29d2_05-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-41169
+FDG,test,normal,fdg_bbb2df1e31_01-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-90674
+FDG,test,normal,fdg_c08293f2b2_07-13-2006-NA-PET-CT Ganzkoerper  primaer mit KM-63210
+FDG,test,normal,fdg_c2ffda4725_04-11-2003-NA-PET-CT Teilkoerper  primaer mit KM-94251
+FDG,test,normal,fdg_c395306306_08-24-2002-NA-PET-CT Ganzkoerper  primaer mit KM-04652
+FDG,test,normal,fdg_c596a50286_05-16-2003-NA-PET-CT Ganzkoerper nativ-76854
+FDG,test,normal,fdg_ca16242e89_09-18-2003-NA-PET-CT Ganzkoerper  primaer mit KM-61834
+FDG,test,normal,fdg_ca5406d339_12-09-2004-NA-PET-CT Teilkoerper  primaer mit KM-57041
+FDG,test,normal,fdg_cbbc9e2879_03-31-2006-NA-PET-CT Ganzkoerper  primaer mit KM-22146
+FDG,test,normal,fdg_d27451634d_03-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-00632
+FDG,test,normal,fdg_d31a5688a2_09-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-27218
+FDG,test,normal,fdg_d3208ff062_03-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-85521
+FDG,test,normal,fdg_d539f5a88b_06-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-88842
+FDG,test,normal,fdg_d6a491e16d_05-30-2003-NA-PET-CT Ganzkoerper  primaer mit KM-95819
+FDG,test,normal,fdg_dc15c1d9bb_06-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-22192
+FDG,test,normal,fdg_df2e16771a_11-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-63775
+FDG,test,normal,fdg_e2a729e21f_12-23-2002-NA-Unspecified CT-78127
+FDG,test,normal,fdg_e37d5b9bc2_12-10-2004-NA-PET-CT Ganzkoerper  primaer mit KM-00773
+FDG,test,normal,fdg_e5b1d6b4bd_10-23-2004-NA-PET-CT Ganzkoerper  primaer mit KM-90543
+FDG,test,normal,fdg_e90a287d09_02-24-2003-NA-PET-CT Ganzkoerper nativ-91559
+FDG,test,normal,fdg_ed7abf4433_12-06-2002-NA-PET-CT Ganzkoerper  primaer mit KM-58502
+FDG,test,normal,fdg_f15b868db6_02-03-2006-NA-PET-CT Ganzkoerper  primaer mit KM-17521
+FDG,test,normal,fdg_f5cff2e59d_05-10-2007-NA-PET-CT Ganzkoerper  primaer mit KM-18997
+FDG,test,normal,fdg_f650c87621_03-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-89620
+FDG,test,normal,fdg_f7a9267a69_02-01-2003-NA-PET-CT Ganzkoerper nativ-68818
+FDG,test,normal,fdg_f8aac0e202_02-26-2006-NA-PET-CT Ganzkoerper  primaer mit KM-41484
+FDG,test,normal,fdg_fde79b6aa9_08-16-2003-NA-PET-CT Ganzkoerper  primaer mit KM-88178
+FDG,test,abnormal,fdg_0117d7f11f_09-13-2001-NA-PET-CT Ganzkoerper  primaer mit KM-68547
+FDG,test,abnormal,fdg_01682f60c3_03-11-2002-NA-PET-CT Ganzkoerper  primaer mit KM-03431
+FDG,test,abnormal,fdg_05808cf24e_07-29-1999-NA-PET-CT Ganzkoerper nativ-42289
+FDG,test,abnormal,fdg_07574bfa00_04-20-2003-NA-PET-CT Ganzkoerper  primaer mit KM-91235
+FDG,test,abnormal,fdg_0b57b247b6_05-02-2002-NA-PET-CT Ganzkoerper  primaer mit KM-42966
+FDG,test,abnormal,fdg_0beb67c923_07-25-1999-NA-PET-CT Ganzkoerper  primaer mit KM-37911
+FDG,test,abnormal,fdg_0ea07b421b_10-27-2001-NA-PET-CT Ganzkoerper  primaer mit KM-81811
+FDG,test,abnormal,fdg_11e258cc1f_03-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-87979
+FDG,test,abnormal,fdg_1285b86bea_02-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-49419
+FDG,test,abnormal,fdg_13b40a817b_02-18-2001-NA-PET-CT Ganzkoerper  primaer mit KM-46202
+FDG,test,abnormal,fdg_1472967bef_12-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-48645
+FDG,test,abnormal,fdg_16cdbc8689_07-15-2005-NA-PET-CT Ganzkoerper  primaer mit KM-33251
+FDG,test,abnormal,fdg_17d334cb6c_08-28-2000-NA-Unspecified CT ABDOMEN-62383
+FDG,test,abnormal,fdg_1956667fce_07-28-2005-NA-PET-CT Ganzkoerper  primaer mit KM-69901
+FDG,test,abnormal,fdg_19b68a666b_04-14-2005-NA-PET-CT Ganzkoerper  primaer mit KM-01313
+FDG,test,abnormal,fdg_1b1bdfc35b_10-29-2000-NA-PET-CT Ganzkoerper  primaer mit KM-59300
+FDG,test,abnormal,fdg_1bb48bfb40_12-02-2000-NA-PET-CT Ganzkoerper  primaer mit KM-90244
+FDG,test,abnormal,fdg_1fcfa34d10_09-19-2003-NA-PET-CT Ganzkoerper  primaer mit KM-71511
+FDG,test,abnormal,fdg_1fe6e48293_06-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-45853
+FDG,test,abnormal,fdg_2140db0ca5_04-13-2007-NA-PET-CT Ganzkoerper  primaer mit KM-11314
+FDG,test,abnormal,fdg_2202a936e0_05-31-2002-NA-PET-CT Ganzkoerper  primaer mit KM-73351
+FDG,test,abnormal,fdg_249c02c01c_03-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-65884
+FDG,test,abnormal,fdg_25707f94a2_07-03-2003-NA-PET-CT Ganzkoerper  primaer mit KM-46163
+FDG,test,abnormal,fdg_27ad42f8a9_07-14-2002-NA-PET-CT Ganzkoerper  primaer mit KM-67664
+FDG,test,abnormal,fdg_27d69a8466_12-16-2001-NA-PET-CT Ganzkoerper  primaer mit KM-68630
+FDG,test,abnormal,fdg_29ab45ef17_06-27-2002-NA-PET-CT Ganzkoerper  primaer mit KM-40288
+FDG,test,abnormal,fdg_2b60c8135a_12-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-49696
+FDG,test,abnormal,fdg_2e44706eaf_05-06-2005-NA-PET-CT Ganzkoerper  primaer mit KM-03974
+FDG,test,abnormal,fdg_2f9aec0275_05-31-2003-NA-PET-CT Ganzkoerper  primaer mit KM-55211
+FDG,test,abnormal,fdg_321bba14bc_03-07-2002-NA-PET-CT Ganzkoerper  primaer mit KM-18724
+FDG,test,abnormal,fdg_3708f576ec_03-08-2002-NA-PET-CT Ganzkoerper  primaer mit KM-02034
+FDG,test,abnormal,fdg_3b1c9155f5_01-31-2003-NA-PET-CT Ganzkoerper  primaer mit KM-94971
+FDG,test,abnormal,fdg_3c71e8f518_12-11-2000-NA-PET-CT Ganzkoerper  primaer mit KM-59350
+FDG,test,abnormal,fdg_3fd361ec14_10-24-2004-NA-PET-CT Ganzkoerper  primaer mit KM-79985
+FDG,test,abnormal,fdg_4250de48c8_02-12-2001-NA-PET-CT Ganzkoerper  primaer mit KM-84118
+FDG,test,abnormal,fdg_442a09f90e_03-16-2002-NA-PET-CT Ganzkoerper  primaer mit KM-24290
+FDG,test,abnormal,fdg_44b08f570e_02-10-2001-NA-PET-CT Ganzkoerper  primaer mit KM-98707
+FDG,test,abnormal,fdg_4776e75543_04-01-2007-NA-PET-CT Ganzkoerper  primaer mit KM-74749
+FDG,test,abnormal,fdg_4848bebb10_02-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-17214
+FDG,test,abnormal,fdg_4c75fa4a5d_04-19-2001-NA-PET-CT Ganzkoerper  primaer mit KM-33664
+FDG,test,abnormal,fdg_4c9e7be363_09-17-2000-NA-PET-CT Ganzkoerper  primaer mit KM-90419
+FDG,test,abnormal,fdg_4dcf62f869_11-03-2000-NA-PET-CT Ganzkoerper  primaer mit KM-52454
+FDG,test,abnormal,fdg_4f7a8f41c0_05-27-2001-NA-PET-CT Ganzkoerper  primaer mit KM-67950
+FDG,test,abnormal,fdg_510fb36781_02-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-07563
+FDG,test,abnormal,fdg_5255c79083_10-20-2001-NA-PET-CT Ganzkoerper  primaer mit KM-36339
+FDG,test,abnormal,fdg_53a0610615_07-14-2001-NA-PET-CT Ganzkoerper  primaer mit KM-95772
+FDG,test,abnormal,fdg_55ca11402a_06-05-2003-NA-PET-CT Ganzkoerper  primaer mit KM-30298
+FDG,test,abnormal,fdg_5a58935b68_12-06-2002-NA-PET-CT Ganzkoerper  primaer mit KM-24073
+FDG,test,abnormal,fdg_5cf118ac06_02-28-2004-NA-PET-CT Ganzkoerper  primaer mit KM-95778
+FDG,test,abnormal,fdg_5d10be5b89_05-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-53829
+FDG,test,abnormal,fdg_605369e88d_09-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-20636
+FDG,test,abnormal,fdg_6170317f2e_02-18-2000-NA-PET-CT Ganzkoerper  primaer mit KM-94274
+FDG,test,abnormal,fdg_62ced197ca_04-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-61481
+FDG,test,abnormal,fdg_68a7ade33c_07-08-2001-NA-PET-CT Ganzkoerper  primaer mit KM-05114
+FDG,test,abnormal,fdg_7147385005_05-09-2002-NA-PET-CT Ganzkoerper  primaer mit KM-92807
+FDG,test,abnormal,fdg_7323c415d0_02-26-2006-NA-PET-CT Ganzkoerper  primaer mit KM-21910
+FDG,test,abnormal,fdg_791ec15924_04-16-2001-NA-PET-CT Ganzkoerper  primaer mit KM-50308
+FDG,test,abnormal,fdg_7a77b26403_10-20-2000-NA-PET-CT Ganzkoerper  primaer mit KM-54468
+FDG,test,abnormal,fdg_7b42056ee3_10-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-73138
+FDG,test,abnormal,fdg_84e7715ed9_01-04-2002-NA-PET-CT Ganzkoerper  primaer mit KM-97526
+FDG,test,abnormal,fdg_89fb723947_09-03-2000-NA-PET-CT Ganzkoerper  primaer mit KM-88227
+FDG,test,abnormal,fdg_901573a747_05-13-2005-NA-PET-CT Ganzkoerper  primaer mit KM-32417
+FDG,test,abnormal,fdg_92c5c944a5_07-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-02737
+FDG,test,abnormal,fdg_97320b0b58_04-17-2005-NA-PET-CT Ganzkoerper  primaer mit KM-10200
+FDG,test,abnormal,fdg_9775598501_05-04-2001-NA-PET-CT Ganzkoerper  primaer mit KM-41170
+FDG,test,abnormal,fdg_983a76fd43_11-01-2001-NA-PET-CT Ganzkoerper  primaer mit KM-70379
+FDG,test,abnormal,fdg_9a2c6e618a_02-14-2000-NA-PET-CT Ganzkoerper  primaer mit KM-05254
+FDG,test,abnormal,fdg_9c8842d12e_01-25-2004-NA-PET-CT Ganzkoerper  primaer mit KM-69216
+FDG,test,abnormal,fdg_a3df01d3a3_10-05-2002-NA-PET-CT Ganzkoerper  primaer mit KM-66224
+FDG,test,abnormal,fdg_a4ff5d0d9d_05-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-03082
+FDG,test,abnormal,fdg_a82f03863a_03-19-2007-NA-PET-CT Ganzkoerper  primaer mit KM-75117
+FDG,test,abnormal,fdg_a9d7a14ba1_08-14-2000-NA-PET-CT Ganzkoerper  primaer mit KM-73530
+FDG,test,abnormal,fdg_ad7cd4a9d2_10-02-2003-NA-Unspecified CT ABDOMEN-67897
+FDG,test,abnormal,fdg_b04be2846e_11-15-2004-NA-PET-CT Ganzkoerper  primaer mit KM-99019
+FDG,test,abnormal,fdg_b258dfa7c2_12-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-07654
+FDG,test,abnormal,fdg_b2f82ed4b9_11-11-2002-NA-Unspecified CT ABDOMEN-06609
+FDG,test,abnormal,fdg_b3d4773f85_11-04-2000-NA-PET-CT Ganzkoerper  primaer mit KM-03046
+FDG,test,abnormal,fdg_b509ace2a2_05-27-2002-NA-PET-CT Ganzkoerper  primaer mit KM-84477
+FDG,test,abnormal,fdg_b6fc20942c_12-28-2001-NA-PET-CT Ganzkoerper  primaer mit KM-65823
+FDG,test,abnormal,fdg_ca58410fad_05-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-00731
+FDG,test,abnormal,fdg_cbbc9e2879_01-16-2006-NA-PET-CT Ganzkoerper  primaer mit KM-56695
+FDG,test,abnormal,fdg_cc5c58c82d_07-26-2001-NA-PET-CT Ganzkoerper  primaer mit KM-77724
+FDG,test,abnormal,fdg_cd2ef932b5_04-27-2003-NA-PET-CT Ganzkoerper  primaer mit KM-12737
+FDG,test,abnormal,fdg_d31c9ebd93_07-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-37139
+FDG,test,abnormal,fdg_d3d61785e6_10-19-2001-NA-PET-CT Ganzkoerper  primaer mit KM-35929
+FDG,test,abnormal,fdg_d69eabbb20_02-01-2001-NA-PET-CT Ganzkoerper  primaer mit KM-78093
+FDG,test,abnormal,fdg_ddbb3c69f0_08-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-00479
+FDG,test,abnormal,fdg_ddca6cfba6_02-27-2004-NA-PET-CT Ganzkoerper  primaer mit KM-47148
+FDG,test,abnormal,fdg_e03b96666f_05-17-2001-NA-PET-CT Ganzkoerper  primaer mit KM-34716
+FDG,test,abnormal,fdg_e252be4334_07-09-2004-NA-PET-CT Ganzkoerper  primaer mit KM-45425
+FDG,test,abnormal,fdg_e2834e6f5c_06-14-2002-NA-PET-CT Ganzkoerper  primaer mit KM-51062
+FDG,test,abnormal,fdg_e4749cda88_11-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-34566
+FDG,test,abnormal,fdg_e77124b7f4_09-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-55351
+FDG,test,abnormal,fdg_ea051a3e6c_10-22-2004-NA-PET-CT Ganzkoerper  primaer mit KM-19249
+FDG,test,abnormal,fdg_ea0fd89f0f_10-25-2003-NA-PET-CT Ganzkoerper  primaer mit KM-32502
+FDG,test,abnormal,fdg_ef9d41b836_05-21-2001-NA-PET-CT Ganzkoerper  primaer mit KM-39055
+FDG,test,abnormal,fdg_f144b214af_02-23-2001-NA-PET-CT Ganzkoerper  primaer mit KM-64199
+FDG,test,abnormal,fdg_f21755a99b_05-05-2005-NA-PET-CT Ganzkoerper  primaer mit KM-44651
+FDG,test,abnormal,fdg_f24f3ce1da_09-14-2001-NA-PET-CT Ganzkoerper  primaer mit KM-27130
+FDG,test,abnormal,fdg_f7067b7bbb_05-26-2001-NA-PET-CT Ganzkoerper  primaer mit KM-25597
+FDG,test,abnormal,fdg_fcdbe15200_12-14-2003-NA-PET-CT Ganzkoerper  primaer mit KM-11682

@@ -1,0 +1,8 @@
+{
+  "tracer": "PSMA",
+  "beta": 1,
+  "body_fraction": 0.014865913383970215,
+  "epochs": 30,
+  "batch_size": 8,
+  "seed": 1203
+}

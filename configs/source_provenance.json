@@ -1,0 +1,90 @@
+{
+  "afseg/strict_af_2p5d.py": {
+    "source": "afseg/strict_af_2p5d.py",
+    "sha256": "d6a309c438b21539d7507567bc63eb13d832e72764d1c36a4e84440f17d4541a"
+  },
+  "afseg/context_adaptive_normal_twin.py": {
+    "source": "afseg/context_adaptive_normal_twin.py",
+    "sha256": "bca170c7ce0fd7ef1266fefc5ca1d78506e0b8ab9eb3fa7e4d46c90b7cd06d54"
+  },
+  "afseg/complete_volume_protocol.py": {
+    "source": "afseg/complete_volume_protocol.py",
+    "sha256": "9c4f35eaaef99490e60ddb26ae71be84f25c143a6453fc79650cd7c51219ad37"
+  },
+  "afseg/synthesis.py": {
+    "source": "afseg/synthesis.py",
+    "sha256": "a6d63840eaa294ba297825b0f45c91d7192226d6875f5183e56776a2fefc12c2"
+  },
+  "afseg/menrf_experts.py": {
+    "source": "afseg/menrf_experts.py",
+    "sha256": "e894569ed505d727e4456d4588fad3e703f4aa0a0d7a16f3de8ed73bf7bc83af"
+  },
+  "afseg/menrf.py": {
+    "source": "afseg/menrf.py",
+    "sha256": "39a19416e8500f1bf863a2b0e72143d4a682d407c3f3442880877d1ce419719e"
+  },
+  "afseg/menrf_calibration.py": {
+    "source": "afseg/menrf_calibration.py",
+    "sha256": "8c355ca109db7de837266c6cd930da11d7d846a84ad1a35faa1046da17d39eff"
+  },
+  "afseg/conditional_multireference.py": {
+    "source": "afseg/conditional_multireference.py",
+    "sha256": "bd63960d73ae76b9ca3750f8217f201427093aeb0b2416008d42039944c7b81e"
+  },
+  "afseg/strict_af_boundary_tta.py": {
+    "source": "afseg/strict_af_boundary_tta.py",
+    "sha256": "ce28bfc124cff448984f49a099220b9632dc24d08ee403656e6434d60a586a25"
+  },
+  "afseg/boundary_tta.py": {
+    "source": "afseg/boundary_tta.py",
+    "sha256": "7618f7c755a501940abf243aa7ecbb78cf5d132dad598acc1d8830d1dca8a498"
+  },
+  "afseg/supported_budget.py": {
+    "source": "afseg/supported_budget.py",
+    "sha256": "11f8dba935726ba99d76ef8c72a12f21b6c9b04af91b4ee7b89145b6eb2995a0"
+  },
+  "afseg/source_data.py": {
+    "source": "afseg/source_data.py",
+    "sha256": "d51726f1428ba14b490ebecaf802ccaf46d5c68a92a303de0bec73ab9727bd8d"
+  },
+  "afseg/patient_budget.py": {
+    "source": "afseg/patient_budget.py",
+    "sha256": "3be588c5e334026f8f13ab8a29043cbc23e88b15634f26d0ad41729f57313a03"
+  },
+  "afseg/core.py": {
+    "source": "afseg/core.py",
+    "sha256": "5c6c18c4282f865c9b0508fec088bf4df1b4c89983c59546a625bf0c99d9e9b9"
+  },
+  "afseg/normal_atlas.py": {
+    "source": "afseg/normal_atlas.py",
+    "sha256": "7a69e75e18a5463f30ad6620988d566ee483297e44433ce2011e1a260cb7ec42"
+  },
+  "afseg/artifacts.py": {
+    "source": "afseg/artifacts.py",
+    "sha256": "b3532ee773fce77bf3c2e53b84eb6158f778af232f4db68f541350a774b792bb"
+  },
+  "scripts/train_local.py": {
+    "source": "scripts/train_strict_af_2p5d_adaphys.py",
+    "sha256": "04f7df7be5d19f447c11ec3d9262eaf80fafa621881b7c760be2b0b2b356aa12"
+  },
+  "scripts/train_context.py": {
+    "source": "scripts/train_context_adaptive_normal_twin.py",
+    "sha256": "b6d3fa4401d8461e82b0761fbcf2856cd5629c754fd306c0583b7d6d6d730385"
+  },
+  "scripts/prepare.py": {
+    "source": "scripts/prepare_strict_af_2p5d_normal.py",
+    "sha256": "47bac3c5a2e857531e1b705629059f080c752d36af6b31ea7935181348ec2a49"
+  },
+  "afseg/shared_head.py": {
+    "source": "tta/legacy_boundary_tta/09_formal_mechanism_ablation/src/formal_mechanism/core.py",
+    "sha256": "ad83049b7e18d263635ddbd517d7dceb31f1f02b1671f24c74175cb3a71b565c"
+  },
+  "afseg/surface_metrics.py": {
+    "source": "tta/legacy_boundary_tta/10_psma18_extended_metrics/src/extended_metrics/core.py",
+    "sha256": "f12d413bc4cf2d0914985df9df39a556aae0a517498ac7db969ba66a0a72ab96"
+  },
+  "afseg/component_filter.py": {
+    "source": "paper_tables/media_final_q24_20261124/filter_q24.py",
+    "sha256": "ec2ff4ea44160e26c9b4ff3f75704765639c11c17ee8a9e47d51cf0e548bae26"
+  }
+}

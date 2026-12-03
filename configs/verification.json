@@ -1,0 +1,29 @@
+{
+  "archived_evidence_replay": [
+    {
+      "cohort": "PSMA18",
+      "case_id": "psma_0198cdca94fbb95f_2019-12-28",
+      "differing_voxels": 0,
+      "seconds": 41.12
+    },
+    {
+      "cohort": "FDG101",
+      "case_id": "fdg_0117d7f11f_09-13-2001-NA-PET-CT Ganzkoerper  primaer mit KM-68547",
+      "differing_voxels": 0,
+      "seconds": 100.24
+    }
+  ],
+  "scope": "Final 3D stage replay on one archived case per tracer; not a rerun of full cohorts or retraining.",
+  "checks": {
+    "pytest": "4 passed",
+    "cli_help": "all seven scripts passed",
+    "raw_inference": "synthetic PET/CT -> native-space NIfTI; shape/spacing/origin verified",
+    "training": "synthetic one-batch local/context training; normal calibration with existing shared head passed",
+    "split_lists": "train scans and positive test scans identical to archived manifests (42/18 PSMA; 405/101 FDG)"
+  },
+  "environment": {
+    "python": "3.10.12",
+    "torch": "2.14.0+cu130",
+    "device": "CPU"
+  }
+}

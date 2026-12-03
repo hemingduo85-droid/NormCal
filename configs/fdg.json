@@ -1,0 +1,8 @@
+{
+  "tracer": "FDG",
+  "beta": 1,
+  "body_fraction": 0.01759666364576431,
+  "epochs": 30,
+  "batch_size": 8,
+  "seed": 1203
+}

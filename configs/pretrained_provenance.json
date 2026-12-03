@@ -1,0 +1,80 @@
+{
+  "psma": {
+    "sources": {
+      "local": {
+        "source": "outputs/strict_af_2p5d_adaphys/training/checkpoint_best.pt",
+        "sha256": "98cffcb9e4cb85bfef4dba259a432156df0fb3bef5f85237b76fbfc6ea2ee81a"
+      },
+      "context": {
+        "source": "outputs/context_adaptive_normal_twin/psma/training/checkpoint_best.pt",
+        "sha256": "6e869c2fc12f7a669b4931faa08be45f40290ae7a2341472aa568afda6ce66b5"
+      },
+      "arms": {
+        "source": "outputs/menrf/psma_calibration/calibration.json",
+        "sha256": "13fc8703b01dbab450b59e9f84851cc0eb51991bc7cad5b5caa0cf3d768a01d8"
+      },
+      "energy": {
+        "source": "ablation/upstream_psma/conditional_multireference/01_normal_calibration/energy_calibration.json",
+        "sha256": "988418f701e15628bc38f7a98c2f143c24e4f46279f1b9ef2932bd274cd47b5a"
+      },
+      "atlas": {
+        "source": "outputs/complete_volume_psma_calibration/atlas.npz",
+        "sha256": "ac3b193f24fcc7f1430ff1dc717346e70a3c20706fe5fe4bf8e4f5e1566839e8"
+      },
+      "prior": {
+        "source": "outputs/strict_af_2p5d_adaphys/training/physiology_prior.npy",
+        "sha256": "4f78c581a89344b0b7b141af82373cafeb565329ae5e6f77345fe7a8524ccf2b"
+      },
+      "head": {
+        "source": "tta/legacy_boundary_tta/09_formal_mechanism_ablation/outputs/normal_shared_head/shared_head.npz",
+        "sha256": "000bd67375805a478fac0c84a9549a543df8bfa6ae62920932e93a3ff8f836ea"
+      }
+    },
+    "release_files": {
+      "shared_head.npz": "000bd67375805a478fac0c84a9549a543df8bfa6ae62920932e93a3ff8f836ea",
+      "priors.npz": "7afb6000ed2bc39cc9e88e8c3ac9722320e42efcb5cdbd9312162bf64d1363ad",
+      "local.pt": "26227b30ee3dc650726d93dffeacfd6652b2882c23cd3f15db7d68c221c0aedb",
+      "calibration.json": "7b756753b88055595e384d7a000b7f0e77266e1b48c3218dd604a64878da5428",
+      "context.pt": "d71d4eaf57c80b4a0e7919e944fe164289f6f811a9f90d7c6cb2e443bc5e34b5"
+    }
+  },
+  "fdg": {
+    "sources": {
+      "local": {
+        "source": "outputs/strict_af_fdg_exp10/training/checkpoint_best.pt",
+        "sha256": "f827f46fe36b40d88ae4566a255b47a5108b16572427089ce15c837b34cb1402"
+      },
+      "context": {
+        "source": "outputs/menrf/fdg_context_training/checkpoint_best.pt",
+        "sha256": "9c285370258ae56d0080eb7bb2229065bbdf56e7486a0f5b6280dcd294c3624e"
+      },
+      "arms": {
+        "source": "outputs/menrf/fdg_calibration/calibration.json",
+        "sha256": "8703f3c586f553690ae3f2f815ad7858308133c2b58238523820f652afc4342b"
+      },
+      "energy": {
+        "source": "ablation/upstream_fdg/strict_arr_transfer/02_normal_calibration/strict_iut/normal_calibration.json",
+        "sha256": "15b3885f9d686bb869fb9c38701e77360a5ad555473d1c1209fb52359d9abb62"
+      },
+      "atlas": {
+        "source": "outputs/fdg_complete_volume_calibration/atlas.npz",
+        "sha256": "a31e7de29c5d93f685d18ec56a602657b150b4637a53598d05e962209685ec57"
+      },
+      "prior": {
+        "source": "outputs/strict_af_fdg_exp10/training/physiology_prior.npy",
+        "sha256": "b4f0ae4d8d8480c182f2371ea355907664260370d1b3ac8b9f2926d218851f27"
+      },
+      "head": {
+        "source": "tta/legacy_boundary_tta/09_formal_mechanism_ablation/outputs/normal_shared_head/shared_head.npz",
+        "sha256": "000bd67375805a478fac0c84a9549a543df8bfa6ae62920932e93a3ff8f836ea"
+      }
+    },
+    "release_files": {
+      "shared_head.npz": "000bd67375805a478fac0c84a9549a543df8bfa6ae62920932e93a3ff8f836ea",
+      "priors.npz": "19682fc893e0e5b6d12aa568cab8ab3586f2550dd0321a655a0c5307d3e4d399",
+      "local.pt": "b860f2f498e21c826dcf2251269302fd039cc6845af687c78ed35e89463750e8",
+      "calibration.json": "5117b56f1a4757e96e4d11255e63dfd195640d60e3c97ff56cc7e93169feaef4",
+      "context.pt": "edfd30562d12ec174cc9f88e24d4388adbffbf4a00e64379fceda5d084b9c16c"
+    }
+  }
+}
