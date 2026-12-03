@@ -1,6 +1,6 @@
 # Paper results
 
-Tables below are unaltered crops of Tables 1–7 in the final author-provided manuscript (`MedIA_2026_HMD.pdf`). They are reported paper results, not new benchmark runs from this release.
+Tables 1–7 from the paper, including baseline comparisons, confidence intervals and ablation studies.
 
 ## Table 1
 

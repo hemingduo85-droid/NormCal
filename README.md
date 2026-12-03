@@ -2,8 +2,6 @@
 
 **Uncertainty-Aware Normality Modeling and Patient-Specific Calibration for Whole-Body PET/CT Anomaly Detection and Lesion Segmentation**
 
-Mingduo He, Yifei Chen, Yuanhan Wang, Beining Wu, Mingxuan Liu, Qiyuan Tian
-
 [Method](#method) · [Data](#datasets) · [Training](#training) · [Inference](#inference) · [Results](#results) · [Citation](#citation)
 
 NormCal learns normal PET appearance from lesion-negative paired PET/CT scans. Two CT-conditioned normal references provide uncertainty-calibrated anomaly evidence; a fixed shared head and scan-specific statistics turn this evidence into a native-space 3D lesion mask.
@@ -16,7 +14,7 @@ NormCal learns normal PET appearance from lesion-negative paired PET/CT scans. T
 - **UCR + RER:** normal-calibrated residuals and soft all-reference evidence fusion.
 - **3D segmentation:** physiological suppression → foreground budget → fixed component filter → ESM pseudo-seeds → SAC → SFP.
 
-The seven-feature linear head is learned offline from pseudo-seeds on normal PSMA scans and shared by PSMA and FDG. Inference estimates per-scan feature statistics; it does not optimize network weights or access lesion annotations.
+The seven-feature linear head is learned offline from pseudo-seeds on normal PSMA scans and shared by PSMA and FDG. Inference uses fixed network weights and estimates feature statistics from each input scan.
 
 ## Code tree
 
@@ -30,7 +28,7 @@ NormCal/
 │   ├── calibrate.py       # Training-normal statistics, atlas, shared head
 │   ├── infer.py           # PET/CT → native-space score and binary mask
 │   ├── evaluate.py        # DSC, PPV, HD95, ASSD
-│   └── check_splits.py    # Scan/patient overlap audit
+│   └── check_splits.py    # Check scan and patient splits
 ├── configs/               # Parameters, frozen scan lists, source/weight hashes
 ├── assets/                # Method diagram, paper tables, representative figures
 ├── docs/                  # Data protocol and complete paper results
@@ -39,7 +37,7 @@ NormCal/
 
 ## Datasets
 
-Download data from the providers; no patient images or lesion masks are included in this repository.
+Datasets are available from the following providers.
 
 | Cohort | Source | Normal training scans | Internal test scans | 3D test scans |
 |---|---|---:|---:|---:|
@@ -53,7 +51,7 @@ CT is clipped to [−160, 240] HU and PET SUV to [0, 10], mapped to [0, 255], an
 
 ## Environment
 
-Recorded paper training environment: **PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA A40**. The following is a pinned release environment; ancillary package pins are not claimed to be a recovered historical environment lock.
+Paper training environment: **PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA A40**. Install the release environment below; additional dependency versions are listed in `requirements.txt`.
 
 ```bash
 git clone https://github.com/hemingduo85-droid/NormCal.git
@@ -67,7 +65,7 @@ pip install -r requirements.txt
 
 ## Training
 
-Use aligned `ct.nii.gz` (HU) and `pet.nii.gz` (SUV) in `data/normal/<case_id>/`. Create `data/splits/train/normal/<case_id>/` directories as the training whitelist. Supply `data/patient_mapping.csv` with `case_id,source_namespace,subject_id` from official metadata; filename prefixes are not accepted as patient identities.
+Use aligned `ct.nii.gz` (HU) and `pet.nii.gz` (SUV) in `data/normal/<case_id>/`. Create `data/splits/train/normal/<case_id>/` directories as the training whitelist. Supply `data/patient_mapping.csv` with `case_id,source_namespace,subject_id` from the dataset provider’s metadata.
 
 ```bash
 python scripts/check_splits.py \
@@ -98,7 +96,7 @@ python scripts/calibrate.py \
 
 Use your actual scan/patient counts when creating a new split. For the FDG training cohort, use 405 scans / 366 patient groups, `configs/fdg.json`, and pass `--shared-head runs/psma/bundle/shared_head.npz` to calibration.
 
-Both reference networks use AdamW, cosine annealing and `L1 + 0.25 × gradient loss + 0.05 × uncertainty loss`. The shared head uses 100 AdamW steps, learning rate 0.03, weight decay 0.0001 and seed 3108. Calibration reads normal scans only; its pseudo-foreground is not a real-lesion annotation. Recomputed calibration is a new run, not a bitwise substitute for archived paper artifacts.
+Both reference networks use AdamW, cosine annealing and `L1 + 0.25 × gradient loss + 0.05 × uncertainty loss`. The shared head uses 100 AdamW steps, learning rate 0.03, weight decay 0.0001 and seed 3108. Calibration uses ESM pseudo-labels from normal scans. Run calibration after training new reference models; use the released bundles for the frozen paper inference settings.
 
 ## Inference
 
@@ -116,9 +114,9 @@ python scripts/infer.py \
   --output runs/example --device cuda --batch-size 16
 ```
 
-For FDG, download `normcal_fdg.zip` and use `--bundle weights/fdg`. Use the original complete examination ID for `--case-id`, since it seeds deterministic pseudo-seed subsampling. Outputs are `anomaly.nii.gz`, `initial.nii.gz`, `prediction.nii.gz`, and `audit.json`; NIfTI spacing, origin and direction follow the input CT. PET and CT must already be co-registered. The script checks geometry and does not silently register or resample mismatched inputs.
+For FDG, download `normcal_fdg.zip` and use `--bundle weights/fdg`. Use the original complete examination ID for `--case-id`, since it seeds deterministic pseudo-seed subsampling. Outputs are `anomaly.nii.gz`, `initial.nii.gz`, `prediction.nii.gz`, and `audit.json`; NIfTI spacing, origin and direction follow the input CT. Inputs must be co-registered PET/CT volumes with matching geometry.
 
-The frozen foreground fractions are 0.014865913383970215 (PSMA) and 0.01759666364576431 (FDG), with β = 1. The shared initial mask removes ≥50 mL components whose score Q3 is <24 before SAC/SFP. The boundary band is 5 mm, with inside/outside thresholds 0.5/0.8. These are the fixed release settings, not a claim that all parameters were selected on an independent validation set.
+The frozen foreground fractions are 0.014865913383970215 (PSMA) and 0.01759666364576431 (FDG), with β = 1. The shared initial mask removes ≥50 mL components whose score Q3 is <24 before SAC/SFP. The boundary band is 5 mm, with inside/outside thresholds 0.5/0.8. These settings are included in the released configurations and model bundles.
 
 ### Evaluation
 
@@ -133,7 +131,7 @@ DSC/PPV are percentages. HD95/ASSD use physical, face-area-weighted surfaces in 
 
 ## Results
 
-Selected **reported paper results** for NormCal:
+Selected results from the paper:
 
 | Cohort | Pixel AUROC ↑ | Image AUROC ↑ | DSC ↑ | PPV ↑ | HD95 ↓ | ASSD ↓ |
 |---|---:|---:|---:|---:|---:|---:|
@@ -152,8 +150,8 @@ All values except surface distances are percentages. [Complete Tables 1–7, inc
 
 ## Citation
 
-Publication details and BibTeX will be added when available. Please do not use a placeholder DOI or venue.
+Publication details and BibTeX will be added when available.
 
 ## License and acknowledgments
 
-Original code is available under the [MIT License](LICENSE). Dataset licenses and access conditions are governed by their providers; this repository does not redistribute the datasets. Paper figures and table excerpts are supplied by the authors for documenting this work. We thank the autoPET and TCIA teams for the public data resources.
+Original code is available under the [MIT License](LICENSE). Dataset licenses and access conditions are governed by their providers. Figures and tables illustrate the method and experimental results. We thank the autoPET and TCIA teams for the public data resources.
