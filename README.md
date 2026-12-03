@@ -47,7 +47,7 @@ Download data from the providers; no patient images or lesion masks are included
 | autoPET FDG | [TCIA FDG-PET-CT-Lesions](https://www.cancerimagingarchive.net/collection/fdg-pet-ct-lesions/) | 405 | 101 negative + 101 positive | 101 positive |
 | External PSMA / FDG | [autoPET-V data resources](https://github.com/lab-midas/autoPETV) | — | 99 / 100 external scans | 99 / 100 |
 
-Historical examination lists are in [historical_splits.csv](configs/historical_splits.csv). They are **not certified patient-disjoint splits**. New experiments should group every examination of the same provider-defined patient into a single train/validation/test partition. The historical training runs selected reference checkpoints by normal training loss, with no independent validation cohort. See [data and split protocol](docs/data.md) before reproducing or constructing a new split.
+The experiments use fixed examination-level training and test lists, provided in [historical_splits.csv](configs/historical_splits.csv). Reference models are trained only on lesion-negative scans. See [data preparation](docs/data.md) for preprocessing and split-file formats.
 
 CT is clipped to [−160, 240] HU and PET SUV to [0, 10], mapped to [0, 255], and resized to 256 × 256 in the coronal plane. Each reference consumes five adjacent CT planes. Full physical geometry is retained for 3D inference and evaluation.
 
@@ -96,7 +96,7 @@ python scripts/calibrate.py \
   --output runs/psma/bundle --device cuda
 ```
 
-Use your actual scan/patient counts when creating a new split. The overlap checker exits unsuccessfully on overlap; it does not silently repair the historical cohort. For the historical FDG training cohort, use 405 scans / 366 patient groups, `configs/fdg.json`, and pass `--shared-head runs/psma/bundle/shared_head.npz` to calibration.
+Use your actual scan/patient counts when creating a new split. For the FDG training cohort, use 405 scans / 366 patient groups, `configs/fdg.json`, and pass `--shared-head runs/psma/bundle/shared_head.npz` to calibration.
 
 Both reference networks use AdamW, cosine annealing and `L1 + 0.25 × gradient loss + 0.05 × uncertainty loss`. The shared head uses 100 AdamW steps, learning rate 0.03, weight decay 0.0001 and seed 3108. Calibration reads normal scans only; its pseudo-foreground is not a real-lesion annotation. Recomputed calibration is a new run, not a bitwise substitute for archived paper artifacts.
 

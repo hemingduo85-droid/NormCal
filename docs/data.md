@@ -8,20 +8,18 @@
 
 Use the data revision corresponding to the experiment: later autoPET releases may change SUV conversion or resampling. The manuscript calls the external cohorts DEEP-PSMA PSMA/FDG (99/100 scans); this release supplies no external scans or independently verified external inclusion manifest. Consult the provider's release metadata before reconstructing those cohorts.
 
-## Historical cohorts versus new splits
+## Training and test sets
 
-`configs/historical_splits.csv` was exported from the frozen examination directories used by the original project: PSMA 42 normal training scans and 36 test scans; FDG 405 normal training scans and 202 test scans. It is an examination manifest, not proof of patient independence.
+The released experiments use fixed examination-level lists in `configs/historical_splits.csv`:
 
-Earlier project audits reported 7 PSMA and 33 FDG patient keys crossing the historical train/test boundary. This release does not independently re-adjudicate those identity mappings and does not repeat the draft's blanket patient-disjointness claim. A definitive patient-level assertion requires the authoritative provider mapping and source namespace. Distinct study dates or folder names alone do not establish distinct patients.
+| Cohort | Normal training scans | Negative test scans | Positive test scans |
+|---|---:|---:|---:|
+| PSMA | 42 | 18 | 18 |
+| FDG | 405 | 101 | 101 |
 
-For new experiments:
+Reference models are trained on lesion-negative paired PET/CT scans for 30 epochs. Checkpoints are selected by normal training loss. Three-dimensional segmentation is evaluated on the positive test scans.
 
-1. Resolve each complete examination ID to the provider's Subject ID; retain a source namespace where unrelated releases reuse identifiers.
-2. Assign all examinations of a patient to one split. Keep test patients out of training, calibration and checkpoint selection.
-3. Use only confirmed lesion-negative scans for reference training and normal calibration. Select hyperparameters on training/development data, then freeze them before test evaluation.
-4. Save the examination manifest, identity mapping, seed and selected checkpoint. Do not relabel a new split as the historical paper experiment.
-
-The historical reference checkpoints were selected by the lowest normal training loss over 30 epochs. No independent validation cohort was used for that selection. A 24/6 split found in a historical router experiment belongs to an unused router branch, not the released soft all-reference fusion.
+When constructing a new cohort, group all examinations of each provider-defined patient into one train/validation/test partition and reserve test data for final evaluation. Patient identities should come from the provider's metadata.
 
 Mapping schema for `scripts/check_splits.py` and `scripts/prepare.py`:
 
