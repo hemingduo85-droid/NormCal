@@ -56,6 +56,8 @@ CT is clipped to [−160, 240] HU and PET SUV to [0, 10], mapped to [0, 255], an
 Recorded paper training environment: **PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA A40**. The following is a pinned release environment; ancillary package pins are not claimed to be a recovered historical environment lock.
 
 ```bash
+git clone https://github.com/hemingduo85-droid/NormCal.git
+cd NormCal
 conda create -n normcal python=3.10.19 -y
 conda activate normcal
 export PYTHONNOUSERSITE=1
